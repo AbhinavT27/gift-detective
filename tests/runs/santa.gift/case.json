@@ -1,0 +1,295 @@
+{
+ "version": 1,
+ "today": "2026-12-23",
+ "input_text": "secret santa at work tomorrow, $20 limit, I barely know the guy. all I know: he has a dog named Biscuit and always has a cold brew",
+ "form": false,
+ "who": {
+  "relationship": "coworker",
+  "closeness": 1,
+  "group": "work",
+  "phrase": "secret santa",
+  "name": null,
+  "pronoun": "he",
+  "age": null,
+  "age_phrase": null,
+  "label": "your secret santa coworker"
+ },
+ "occasion": {
+  "name": "secret santa",
+  "phrase": "secret santa",
+  "serious": false,
+  "milestone": null
+ },
+ "budget": {
+  "min": 0,
+  "max": 20,
+  "phrase": "$20",
+  "assumed": false,
+  "currency": "$"
+ },
+ "date": {
+  "phrase": "tomorrow",
+  "date": "2026-12-24",
+  "days_until": 1,
+  "rush": true
+ },
+ "clues": [
+  {
+   "phrase": "cold brew",
+   "field": "like",
+   "tags": [
+    "coffee"
+   ],
+   "label": "coffee"
+  },
+  {
+   "phrase": "dog",
+   "field": "like",
+   "tags": [
+    "dog",
+    "pets"
+   ],
+   "label": "dog"
+  }
+ ],
+ "context": [
+  "secret santa",
+  "barely know the"
+ ],
+ "dislikes": [],
+ "already_has": [],
+ "wants": [],
+ "flags": {
+  "has_everything": false,
+  "minimalist": false,
+  "no_alcohol": false,
+  "vegan": false,
+  "snooping_request": false,
+  "kid": false,
+  "serious": false,
+  "budget_assumed": false
+ },
+ "kid_skipped": [],
+ "case_notes": [
+  {
+   "label": "coffee",
+   "phrase": "cold brew",
+   "field": "like"
+  },
+  {
+   "label": "dog",
+   "phrase": "dog",
+   "field": "like"
+  }
+ ],
+ "lineup": [
+  {
+   "rank": 1,
+   "id": "glass-cold-brew-tumbler-with-a-straw",
+   "name": "Glass cold brew tumbler with a straw",
+   "price": [
+    12,
+    20
+   ],
+   "price_band": "$12-20",
+   "kind": "thing",
+   "effort": "low",
+   "personal": 1,
+   "sized": false,
+   "clues": [
+    "cold brew"
+   ],
+   "fit": "in budget",
+   "score": 5.4,
+   "wanted": false,
+   "category": "tumbler"
+  },
+  {
+   "rank": 2,
+   "id": "coffee-shop-gift-card",
+   "name": "Coffee shop gift card",
+   "price": [
+    10,
+    20
+   ],
+   "price_band": "$10-20",
+   "kind": "thing",
+   "effort": "low",
+   "personal": 1,
+   "sized": false,
+   "clues": [
+    "cold brew"
+   ],
+   "fit": "in budget",
+   "score": 4.6,
+   "wanted": false,
+   "category": "coffee-card"
+  },
+  {
+   "rank": 3,
+   "id": "bandana-for-their-dog",
+   "name": "Bandana for their dog",
+   "price": [
+    8,
+    18
+   ],
+   "price_band": "$8-18",
+   "kind": "thing",
+   "effort": "low",
+   "personal": 1,
+   "sized": false,
+   "clues": [
+    "dog"
+   ],
+   "fit": "in budget",
+   "score": 3.6,
+   "wanted": false,
+   "category": "dog-bandana"
+  },
+  {
+   "rank": 4,
+   "id": "leash-clip-waste-bag-holder",
+   "name": "Leash-clip waste bag holder",
+   "price": [
+    8,
+    15
+   ],
+   "price_band": "$8-15",
+   "kind": "thing",
+   "effort": "low",
+   "personal": 1,
+   "sized": false,
+   "clues": [
+    "dog"
+   ],
+   "fit": "in budget",
+   "score": 3.6,
+   "wanted": false,
+   "category": "dog-bag"
+  },
+  {
+   "rank": 5,
+   "id": "insulated-travel-mug",
+   "name": "Insulated travel mug",
+   "price": [
+    18,
+    35
+   ],
+   "price_band": "$18-35",
+   "kind": "thing",
+   "effort": "low",
+   "personal": 1,
+   "sized": false,
+   "clues": [
+    "cold brew"
+   ],
+   "fit": "low end fits",
+   "score": 3.25,
+   "wanted": false,
+   "category": "travel-mug"
+  }
+ ],
+ "wildcard": {
+  "rank": null,
+  "id": "small-batch-coffee-bean-sampler",
+  "name": "Small-batch coffee bean sampler",
+  "price": [
+   18,
+   40
+  ],
+  "price_band": "$18-40",
+  "kind": "consumable",
+  "effort": "low",
+  "personal": 1,
+  "sized": false,
+  "clues": [
+   "cold brew"
+  ],
+  "fit": "low end fits",
+  "score": 3.0,
+  "wanted": false,
+  "category": "coffee-beans"
+ },
+ "diy": {
+  "rank": null,
+  "id": "homemade-dog-treats",
+  "name": "Homemade dog treats",
+  "price": [
+   5,
+   10
+  ],
+  "price_band": "$5-10",
+  "kind": "diy",
+  "effort": "medium",
+  "personal": 1,
+  "sized": false,
+  "clues": [
+   "dog"
+  ],
+  "fit": "in budget",
+  "score": 3.6,
+  "wanted": false,
+  "category": "diy-dogtreats"
+ },
+ "excluded": [],
+ "card": {
+  "tone": "Friendly and light. Nothing personal or inside-jokey. Sign with your full name. Secret santa: leave it unsigned (or sign 'Your Secret Santa') unless your group reveals names.",
+  "versions": [
+   "sweet",
+   "funny"
+  ],
+  "hooks": [
+   "cold brew",
+   "dog"
+  ],
+  "max_words": 60,
+  "banned": [
+   "another trip around the sun",
+   "hope your day is as special as you are",
+   "as special as you are",
+   "here's to many more",
+   "age is just a number",
+   "not getting older",
+   "getting better with age",
+   "over the hill",
+   "words can't express",
+   "words cannot express",
+   "from the bottom of my heart",
+   "live laugh love",
+   "all your wishes come true",
+   "special day for a special person",
+   "you deserve the world",
+   "you deserve it all",
+   "the best is yet to come",
+   "enjoy your special day",
+   "have a blessed day",
+   "hbd",
+   "wishing you all the best",
+   "thinking of you at this time",
+   "it's the thought that counts",
+   "treat yourself",
+   "you're one in a million"
+  ],
+  "name": null,
+  "pronoun": "he"
+ },
+ "before_you_buy": [
+  "Check current prices before you buy: these are rough bands, not live prices.",
+  "The secret santa is 1 day away: shipping likely won't make it. Pick it up in a store, go with an experience, or give a printed IOU.",
+  "December shipping runs slow; leave extra days.",
+  "Some bands run past the budget: aim for the low end."
+ ],
+ "questions": [],
+ "allowed_prices": [
+  0,
+  5,
+  8,
+  10,
+  12,
+  15,
+  18,
+  20,
+  35,
+  40
+ ]
+}

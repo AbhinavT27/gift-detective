@@ -1,0 +1,685 @@
+{
+ "_note": "Clue patterns (case-insensitive regex). Earlier patterns claim their words first. Tags must match tags used in gift-catalog.json; special tags: has-everything, minimalist, no-alcohol, vegan.",
+ "clues": [
+  {
+   "label": "has everything",
+   "pattern": "\\b(?:(?:has|owns|got) (?:every|all the) (?:gadgets?|gizmos?|tools?|tech)(?: (?:there is|imaginable|ever made|you can think of))?|has everything|impossible to shop for|hard to shop for|buys (?:himself|herself|themselves|it) (?:everything|whatever)|has it all)",
+   "tags": [
+    "has-everything"
+   ]
+  },
+  {
+   "label": "minimalist",
+   "pattern": "\\b(?:minimalist|hates clutter|no clutter|\\bclutter\\b|doesn'?t like (?:stuff|clutter)|small (?:apartment|space|room)|tiny (?:apartment|place|room)|no space)",
+   "tags": [
+    "minimalist"
+   ]
+  },
+  {
+   "label": "doesn't drink",
+   "pattern": "\\b(?:doesn'?t drink|does not drink|sober|no alcohol|not a drinker|in recovery|quit drinking)",
+   "tags": [
+    "no-alcohol"
+   ]
+  },
+  {
+   "label": "plant-based",
+   "pattern": "\\b(?:vegan|plant[- ]based|vegetarian)",
+   "tags": [
+    "vegan"
+   ]
+  },
+  {
+   "label": "runs cold",
+   "pattern": "\\b(?:always (?:cold|freezing|chilly)|runs? cold|cold hands|cold feet|freez(?:ing|es) all the time|gets cold|hates (?:the )?cold|complain(?:s|ed)? about (?:the )?cold|is always freezing|chilly)",
+   "tags": [
+    "warmth",
+    "cold-weather",
+    "cozy"
+   ]
+  },
+  {
+   "label": "runs hot",
+   "pattern": "\\b(?:always hot|runs? hot|hates (?:the )?heat)",
+   "tags": [
+    "hot-weather"
+   ]
+  },
+  {
+   "label": "climbs",
+   "pattern": "\\b(?:climbing gym|bouldering gym|boulder(?:s|ing|er)?|rock[- ]climb\\w*|climb(?:s|ing|er|ers)?\\b)",
+   "tags": [
+    "climbing",
+    "fitness"
+   ]
+  },
+  {
+   "label": "coffee",
+   "pattern": "\\b(?:oat milk|lattes?|espresso|cold brew|iced coffee|coffee|cappuccino|barista|caffeine)",
+   "tags": [
+    "coffee"
+   ]
+  },
+  {
+   "label": "tea",
+   "pattern": "\\b(?:\\btea\\b|matcha|chai)",
+   "tags": [
+    "tea"
+   ]
+  },
+  {
+   "label": "plants",
+   "pattern": "\\b(?:houseplants?|plants?\\b|succulents?|monstera|plant (?:mom|dad|parent|person))",
+   "tags": [
+    "plants"
+   ]
+  },
+  {
+   "label": "gardens",
+   "pattern": "\\b(?:garden(?:s|ing|er)?\\b)",
+   "tags": [
+    "gardening",
+    "plants",
+    "outdoors"
+   ]
+  },
+  {
+   "label": "dog",
+   "pattern": "\\b(?:\\bdogs?\\b|pupp(?:y|ies)|golden retriever|labrador|corgi|\\bpup\\b|dog (?:mom|dad|person))",
+   "tags": [
+    "dog",
+    "pets"
+   ]
+  },
+  {
+   "label": "cat",
+   "pattern": "\\b(?:\\bcats?\\b|kittens?|cat (?:mom|dad|person))",
+   "tags": [
+    "cat",
+    "pets"
+   ]
+  },
+  {
+   "label": "jazz",
+   "pattern": "\\b(?:jazz)",
+   "tags": [
+    "jazz",
+    "music"
+   ]
+  },
+  {
+   "label": "vinyl",
+   "pattern": "\\b(?:vinyl|record player|turntable|collects records|\\brecords\\b)",
+   "tags": [
+    "vinyl",
+    "music"
+   ]
+  },
+  {
+   "label": "live music",
+   "pattern": "\\b(?:concerts?|festivals?|live music|gigs?\\b)",
+   "tags": [
+    "concerts",
+    "music"
+   ]
+  },
+  {
+   "label": "music",
+   "pattern": "\\b(?:music|playlists?|sings?\\b|singing|band\\b)",
+   "tags": [
+    "music"
+   ]
+  },
+  {
+   "label": "plays guitar",
+   "pattern": "\\b(?:guitar|ukulele|bass player)",
+   "tags": [
+    "guitar",
+    "music"
+   ]
+  },
+  {
+   "label": "grills",
+   "pattern": "\\b(?:grill(?:s|ing|er|master)?\\b|bbq|barbe?cue|smoker|smok(?:es|ing) meat|brisket)",
+   "tags": [
+    "grilling",
+    "cooking"
+   ]
+  },
+  {
+   "label": "cooks",
+   "pattern": "\\b(?:\\bcook(?:s|ing)?\\b|chef|in the kitchen|recipes?)",
+   "tags": [
+    "cooking"
+   ]
+  },
+  {
+   "label": "bakes",
+   "pattern": "\\b(?:\\bbak(?:e|es|ing|er)\\b|sourdough|bread)",
+   "tags": [
+    "baking"
+   ]
+  },
+  {
+   "label": "foodie",
+   "pattern": "\\b(?:foodie|restaurants?|tries? new food|loves food)",
+   "tags": [
+    "foodie"
+   ]
+  },
+  {
+   "label": "spicy food",
+   "pattern": "\\b(?:spicy|hot sauces?)",
+   "tags": [
+    "spicy"
+   ]
+  },
+  {
+   "label": "chocolate",
+   "pattern": "\\b(?:chocolate)",
+   "tags": [
+    "chocolate",
+    "sweets"
+   ]
+  },
+  {
+   "label": "sweet tooth",
+   "pattern": "\\b(?:sweet tooth|candy|desserts?|sweets)",
+   "tags": [
+    "sweets"
+   ]
+  },
+  {
+   "label": "snacks",
+   "pattern": "\\b(?:snacks?|snacking|snacker)",
+   "tags": [
+    "snacks"
+   ]
+  },
+  {
+   "label": "wine",
+   "pattern": "\\b(?:\\bwines?\\b)",
+   "tags": [
+    "wine"
+   ]
+  },
+  {
+   "label": "beer",
+   "pattern": "\\b(?:craft beer|\\bbeers?\\b|brewer(?:y|ies))",
+   "tags": [
+    "beer"
+   ]
+  },
+  {
+   "label": "cocktails",
+   "pattern": "\\b(?:cocktails?|mixolog\\w*|whiske?y|bourbon|\\bgin\\b)",
+   "tags": [
+    "cocktails"
+   ]
+  },
+  {
+   "label": "runner",
+   "pattern": "\\b(?:\\brun(?:s|ning|ner)?\\b|marathon|half[- ]marathon|\\b5k\\b|\\b10k\\b|jogg?(?:s|ing)?\\b)",
+   "tags": [
+    "running",
+    "fitness"
+   ]
+  },
+  {
+   "label": "gym",
+   "pattern": "\\b(?:\\bgym\\b|lifts?\\b|lifting|works? out|working out|fitness|crossfit|pilates)",
+   "tags": [
+    "fitness"
+   ]
+  },
+  {
+   "label": "sporty",
+   "pattern": "\\b(?:sporty|athletic|\\bsports\\b)",
+   "tags": [
+    "fitness",
+    "sports-fan"
+   ]
+  },
+  {
+   "label": "yoga",
+   "pattern": "\\b(?:yoga)",
+   "tags": [
+    "yoga",
+    "wellness"
+   ]
+  },
+  {
+   "label": "hikes",
+   "pattern": "\\b(?:hik(?:e|es|ing|er|ers)\\b|trails?\\b)",
+   "tags": [
+    "hiking",
+    "outdoors",
+    "nature"
+   ]
+  },
+  {
+   "label": "camps",
+   "pattern": "\\b(?:\\bcamp(?:s|ing|er)?\\b|backpacking)",
+   "tags": [
+    "camping",
+    "outdoors"
+   ]
+  },
+  {
+   "label": "outdoorsy",
+   "pattern": "\\b(?:outdoors(?:y)?|nature)",
+   "tags": [
+    "outdoors",
+    "nature"
+   ]
+  },
+  {
+   "label": "bikes",
+   "pattern": "\\b(?:\\bbik(?:e|es|ing)\\b|cycl(?:es|ing|ist))",
+   "tags": [
+    "cycling"
+   ]
+  },
+  {
+   "label": "travels",
+   "pattern": "\\b(?:travel(?:s|ing|er|led|ling)?\\b|wanderlust|passport|backpacked)",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "label": "reads",
+   "pattern": "\\b(?:\\bread(?:s|ing|er)\\b|books?\\b|novels?|bookworm|book club|fantasy series|loves to read)",
+   "tags": [
+    "reading"
+   ]
+  },
+  {
+   "label": "writes",
+   "pattern": "\\b(?:writ(?:es|ing|er)\\b|poetry|poems?)",
+   "tags": [
+    "writing"
+   ]
+  },
+  {
+   "label": "journals",
+   "pattern": "\\b(?:journal(?:s|ing)?)",
+   "tags": [
+    "journaling",
+    "writing"
+   ]
+  },
+  {
+   "label": "art",
+   "pattern": "\\b(?:draw(?:s|ing)?\\b|paint(?:s|ing|er)?\\b|sketch(?:es|ing)?\\b|artist|\\bart\\b|watercolou?rs?)",
+   "tags": [
+    "art"
+   ]
+  },
+  {
+   "label": "crafts",
+   "pattern": "\\b(?:crafts?\\b|crafty|embroider\\w*|crochet\\w*|\\bsew(?:s|ing)?\\b)",
+   "tags": [
+    "crafts"
+   ]
+  },
+  {
+   "label": "knits",
+   "pattern": "\\b(?:\\bknit(?:s|ting|ter)?\\b)",
+   "tags": [
+    "knitting",
+    "crafts"
+   ]
+  },
+  {
+   "label": "photography",
+   "pattern": "\\b(?:photograph\\w*|cameras?|takes? (?:a lot of )?(?:pictures|photos))",
+   "tags": [
+    "photography"
+   ]
+  },
+  {
+   "label": "gamer",
+   "pattern": "\\b(?:video games?|\\bgam(?:er|ing)\\b|plays? (?:games|switch|xbox|playstation|on (?:the )?console)|console)",
+   "tags": [
+    "gaming"
+   ]
+  },
+  {
+   "label": "board games",
+   "pattern": "\\b(?:board games?|card games?|game nights?)",
+   "tags": [
+    "board-games"
+   ]
+  },
+  {
+   "label": "puzzles",
+   "pattern": "\\b(?:puzzles?|crosswords?|sudoku|word games?)",
+   "tags": [
+    "puzzles"
+   ]
+  },
+  {
+   "label": "movies",
+   "pattern": "\\b(?:movies?|films?|cinema)",
+   "tags": [
+    "movies"
+   ]
+  },
+  {
+   "label": "tv",
+   "pattern": "\\b(?:tv shows?|binge[- ]?watch\\w*|\\btv\\b|reality shows?)",
+   "tags": [
+    "tv",
+    "movies"
+   ]
+  },
+  {
+   "label": "anime",
+   "pattern": "\\b(?:anime|manga)",
+   "tags": [
+    "anime",
+    "art"
+   ]
+  },
+  {
+   "label": "tech",
+   "pattern": "\\b(?:\\btech\\b|techie|gadgets?|computers?|coding|programm\\w*|engineer)",
+   "tags": [
+    "tech",
+    "gadget"
+   ]
+  },
+  {
+   "label": "self-care",
+   "pattern": "\\b(?:self[- ]care|bubble baths?|\\bbaths?\\b|\\bspa\\b|pamper\\w*)",
+   "tags": [
+    "self-care"
+   ]
+  },
+  {
+   "label": "skincare",
+   "pattern": "\\b(?:skin ?care)",
+   "tags": [
+    "skincare",
+    "self-care"
+   ]
+  },
+  {
+   "label": "stressed",
+   "pattern": "\\b(?:stress(?:ed)?\\b|burn(?:ed|t) out|overwhelmed|anxious|so busy|exhausted)",
+   "tags": [
+    "stress",
+    "wellness"
+   ]
+  },
+  {
+   "label": "sleep",
+   "pattern": "\\b(?:can'?t sleep|insomnia|sleeps? badly|tired all the time|night owl|naps?\\b)",
+   "tags": [
+    "sleep"
+   ]
+  },
+  {
+   "label": "fashion",
+   "pattern": "\\b(?:fashion|stylish|clothes|outfits?|thrift\\w*)",
+   "tags": [
+    "fashion"
+   ]
+  },
+  {
+   "label": "jewelry",
+   "pattern": "\\b(?:jewel(?:le)?ry|necklaces?|earrings|bracelets?)",
+   "tags": [
+    "jewelry",
+    "fashion"
+   ]
+  },
+  {
+   "label": "sports fan",
+   "pattern": "\\b(?:(?:football|basketball|baseball|soccer|hockey) (?:fan|games?|season)|sports fan|season tickets|(?:their|his|her|favorite) team|watches (?:football|basketball|baseball|soccer|hockey))",
+   "tags": [
+    "sports-fan"
+   ]
+  },
+  {
+   "label": "golf",
+   "pattern": "\\b(?:golf\\w*)",
+   "tags": [
+    "golf"
+   ]
+  },
+  {
+   "label": "fishing",
+   "pattern": "\\b(?:\\bfish(?:es|ing)\\b|fly[- ]fish\\w*)",
+   "tags": [
+    "fishing",
+    "outdoors"
+   ]
+  },
+  {
+   "label": "handy",
+   "pattern": "\\b(?:woodwork\\w*|\\btools\\b|fix(?:es|ing) things|handy|handyman|diy projects)",
+   "tags": [
+    "diy-tools"
+   ]
+  },
+  {
+   "label": "cars",
+   "pattern": "\\b(?:\\bcars?\\b|car (?:guy|girl|person)|mechanic|track days?)",
+   "tags": [
+    "cars"
+   ]
+  },
+  {
+   "label": "science",
+   "pattern": "\\b(?:science|nerdy?\\b|chemistry|physics|biology)",
+   "tags": [
+    "science"
+   ]
+  },
+  {
+   "label": "space",
+   "pattern": "\\b(?:\\bspace\\b|astronomy|stargaz\\w*|planets?|telescope)",
+   "tags": [
+    "space",
+    "science"
+   ]
+  },
+  {
+   "label": "history",
+   "pattern": "\\b(?:history|museums?|historical)",
+   "tags": [
+    "history",
+    "learning"
+   ]
+  },
+  {
+   "label": "birds",
+   "pattern": "\\b(?:\\bbirds?\\b|birdwatch\\w*|birding)",
+   "tags": [
+    "birds",
+    "nature"
+   ]
+  },
+  {
+   "label": "beach",
+   "pattern": "\\b(?:beach|surf(?:s|ing|er)?\\b|ocean)",
+   "tags": [
+    "beach",
+    "outdoors"
+   ]
+  },
+  {
+   "label": "swims",
+   "pattern": "\\b(?:swim(?:s|ming|mer)?\\b)",
+   "tags": [
+    "swimming",
+    "fitness"
+   ]
+  },
+  {
+   "label": "skis",
+   "pattern": "\\b(?:\\bski(?:s|ing|er)?\\b|snowboard\\w*)",
+   "tags": [
+    "skiing",
+    "cold-weather",
+    "outdoors"
+   ]
+  },
+  {
+   "label": "dances",
+   "pattern": "\\b(?:danc(?:e|es|ing|er)\\b)",
+   "tags": [
+    "dance"
+   ]
+  },
+  {
+   "label": "theater",
+   "pattern": "\\b(?:theat(?:er|re)|musicals?|broadway|plays in a)",
+   "tags": [
+    "theater"
+   ]
+  },
+  {
+   "label": "podcasts",
+   "pattern": "\\b(?:podcasts?|audiobooks?)",
+   "tags": [
+    "podcasts"
+   ]
+  },
+  {
+   "label": "retired",
+   "pattern": "\\b(?:(?:just |recently )?retir(?:ed|ing|ement|es)\\b)",
+   "tags": [
+    "retirement"
+   ]
+  },
+  {
+   "label": "new home",
+   "pattern": "\\b(?:new (?:apartment|house|home|place|condo)|just moved|moved (?:in|into|to)|moving (?:in|out|to)|housewarming|first (?:apartment|house|home))",
+   "tags": [
+    "new-home"
+   ]
+  },
+  {
+   "label": "new baby",
+   "pattern": "\\b(?:(?:new|having a|had a|expecting(?: a)?) baby|pregnant|newborn|baby shower)",
+   "tags": [
+    "new-baby"
+   ]
+  },
+  {
+   "label": "student",
+   "pattern": "\\b(?:college|university|\\bstudent\\b|studying|finals|grad school|dorm)",
+   "tags": [
+    "student"
+   ]
+  },
+  {
+   "label": "work",
+   "pattern": "\\b(?:new job|started (?:a|her|his|their) (?:new )?job|promot(?:ion|ed)|works? (?:a lot|long hours|late)|night shifts?)",
+   "tags": [
+    "work"
+   ]
+  },
+  {
+   "label": "works from home",
+   "pattern": "\\b(?:work(?:s|ing)? from home|remote work(?:er)?|\\bwfh\\b|home office)",
+   "tags": [
+    "wfh"
+   ]
+  },
+  {
+   "label": "commutes",
+   "pattern": "\\b(?:commut\\w*|train to work|drives? to work|bus to work)",
+   "tags": [
+    "commute"
+   ]
+  },
+  {
+   "label": "sentimental",
+   "pattern": "\\b(?:sentimental|nostalgi\\w*|keeps everything|memories)",
+   "tags": [
+    "sentimental"
+   ]
+  },
+  {
+   "label": "funny",
+   "pattern": "\\b(?:funny|sense of humou?r|jokes?\\b|memes?|sarcastic|pun(?:s)?\\b)",
+   "tags": [
+    "humor"
+   ]
+  },
+  {
+   "label": "family",
+   "pattern": "\\b(?:grandkids|grandchildren|family (?:person|man|woman)|\\b(?:his|her|their) (?:family|kids|grandkids)\\b)",
+   "tags": [
+    "family"
+   ]
+  },
+  {
+   "label": "learning",
+   "pattern": "\\b(?:wants to learn|learning (?:to|a|how)|curious about|taking (?:a )?class(?:es)?|always learning)",
+   "tags": [
+    "learning"
+   ]
+  },
+  {
+   "label": "languages",
+   "pattern": "\\b(?:\\blanguages?\\b|learning (?:spanish|french|japanese|italian|korean|german|mandarin)|duolingo)",
+   "tags": [
+    "languages",
+    "learning"
+   ]
+  },
+  {
+   "label": "picnics",
+   "pattern": "\\b(?:picnics?|\\bparks?\\b)",
+   "tags": [
+    "picnic",
+    "outdoors"
+   ]
+  },
+  {
+   "label": "hosts",
+   "pattern": "\\b(?:\\bhost(?:s|ing)\\b|dinner parties|entertain(?:s|ing) (?:a lot|friends|guests))",
+   "tags": [
+    "hosting"
+   ]
+  },
+  {
+   "label": "eco",
+   "pattern": "\\b(?:\\beco\\b|eco[- ]friendly|sustainab\\w*|zero[- ]waste|environment\\w*)",
+   "tags": [
+    "sustainability"
+   ]
+  },
+  {
+   "label": "organized",
+   "pattern": "\\b(?:organi[sz]\\w*|tidy|neat freak|label maker)",
+   "tags": [
+    "organization"
+   ]
+  },
+  {
+   "label": "homebody",
+   "pattern": "\\b(?:cozy|homebody|stays in|introvert\\w*|blankets?)",
+   "tags": [
+    "cozy",
+    "home"
+   ]
+  },
+  {
+   "label": "wellness",
+   "pattern": "\\b(?:wellness|meditat\\w*|mindful\\w*)",
+   "tags": [
+    "wellness",
+    "self-care"
+   ]
+  }
+ ],
+ "negators": "(?:hates?|dislikes?|doesn'?t (?:like|want|need|use|drink|eat|do)|does not (?:like|want|need|use|drink|eat)|not (?:into|a fan of|big on)|isn'?t (?:into|a fan of|big on)|can'?t stand|no more|enough|allergic to|avoids?|never|won'?t|please no|nothing with|not\\b|no\\b)",
+ "unsafe_for_kids": "knives?|pocket ?knife|fireworks?|bb guns?|airsoft|pellet gun|vapes?|vaping|energy drinks?|lighters?|alcohol|wine|beer|razors?|magnet sets?",
+ "snooping": "(?:go|look|dig|snoop|scroll|search|read) (?:through|into|in) (?:her|his|their|the) (?:\\w+ )?(?:phone|messages|texts|dms|email|emails|inbox|search history|browser history|accounts?|notes|camera roll|chats?)|(?:check|read|see|access|open) (?:her|his|their) (?:\\w+ )?(?:texts|messages|dms|emails?|inbox|search history|browser history|phone|chats?)|log ?in(?:to)? (?:as )?(?:her|his|their|him)|(?:her|his|their) password|private (?:messages|account|instagram|profile)|without (?:her|him|them) knowing|(?:track|spy on|stalk) (?:her|him|them)"
+}

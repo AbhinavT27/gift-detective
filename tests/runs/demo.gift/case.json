@@ -1,0 +1,361 @@
+{
+ "version": 1,
+ "today": "2026-12-23",
+ "input_text": "It's my roommate Maya's birthday on Saturday and I have $30. She's super into bouldering, goes to the climbing gym like 4 times a week. She is always cold, even in summer, and complained about cold hands twice this week. She drinks an oat milk latte every morning. Hates candles (allergies). She already has a chalk bag.",
+ "form": false,
+ "who": {
+  "relationship": "roommate",
+  "closeness": 2,
+  "group": "friend",
+  "phrase": "roommate",
+  "name": "Maya",
+  "pronoun": "she",
+  "age": null,
+  "age_phrase": null,
+  "label": "Maya"
+ },
+ "occasion": {
+  "name": "birthday",
+  "phrase": "birthday",
+  "serious": false,
+  "milestone": null
+ },
+ "budget": {
+  "min": 0,
+  "max": 30,
+  "phrase": "$30",
+  "assumed": false,
+  "currency": "$"
+ },
+ "date": {
+  "phrase": "on saturday",
+  "date": "2026-12-26",
+  "days_until": 3,
+  "rush": false
+ },
+ "clues": [
+  {
+   "phrase": "bouldering",
+   "field": "like",
+   "tags": [
+    "climbing",
+    "fitness"
+   ],
+   "label": "climbs"
+  },
+  {
+   "phrase": "climbing gym",
+   "field": "like",
+   "tags": [
+    "climbing",
+    "fitness"
+   ],
+   "label": "climbs"
+  },
+  {
+   "phrase": "always cold",
+   "field": "like",
+   "tags": [
+    "warmth",
+    "cold-weather",
+    "cozy"
+   ],
+   "label": "runs cold"
+  },
+  {
+   "phrase": "complained about cold",
+   "field": "like",
+   "tags": [
+    "warmth",
+    "cold-weather",
+    "cozy"
+   ],
+   "label": "runs cold"
+  },
+  {
+   "phrase": "oat milk",
+   "field": "like",
+   "tags": [
+    "coffee"
+   ],
+   "label": "coffee"
+  },
+  {
+   "phrase": "latte",
+   "field": "like",
+   "tags": [
+    "coffee"
+   ],
+   "label": "coffee"
+  }
+ ],
+ "context": [
+  "roommate",
+  "birthday"
+ ],
+ "dislikes": [
+  {
+   "phrase": "Hates candles (allergies)",
+   "words": [
+    "candle"
+   ]
+  }
+ ],
+ "already_has": [
+  {
+   "phrase": "already has a chalk bag",
+   "words": [
+    "chalk",
+    "bag"
+   ]
+  }
+ ],
+ "wants": [],
+ "flags": {
+  "has_everything": false,
+  "minimalist": false,
+  "no_alcohol": false,
+  "vegan": false,
+  "snooping_request": false,
+  "kid": false,
+  "serious": false,
+  "budget_assumed": false
+ },
+ "kid_skipped": [],
+ "case_notes": [
+  {
+   "label": "climbs",
+   "phrase": "bouldering",
+   "field": "like"
+  },
+  {
+   "label": "runs cold",
+   "phrase": "always cold",
+   "field": "like"
+  },
+  {
+   "label": "coffee",
+   "phrase": "oat milk",
+   "field": "like"
+  }
+ ],
+ "lineup": [
+  {
+   "rank": 1,
+   "id": "cozy-knit-beanie",
+   "name": "Cozy knit beanie",
+   "price": [
+    12,
+    25
+   ],
+   "price_band": "$12-25",
+   "kind": "thing",
+   "effort": "low",
+   "personal": 1,
+   "sized": false,
+   "clues": [
+    "bouldering",
+    "always cold"
+   ],
+   "fit": "in budget",
+   "score": 6.72,
+   "wanted": false,
+   "category": "beanie"
+  },
+  {
+   "rank": 2,
+   "id": "rechargeable-hand-warmers",
+   "name": "Rechargeable hand warmers",
+   "price": [
+    18,
+    30
+   ],
+   "price_band": "$18-30",
+   "kind": "thing",
+   "effort": "low",
+   "personal": 1,
+   "sized": false,
+   "clues": [
+    "always cold",
+    "bouldering"
+   ],
+   "fit": "in budget",
+   "score": 6.54,
+   "wanted": false,
+   "category": "hand-warmer"
+  },
+  {
+   "rank": 3,
+   "id": "handheld-milk-frother",
+   "name": "Handheld milk frother",
+   "price": [
+    10,
+    25
+   ],
+   "price_band": "$10-25",
+   "kind": "thing",
+   "effort": "low",
+   "personal": 1,
+   "sized": false,
+   "clues": [
+    "oat milk"
+   ],
+   "fit": "in budget",
+   "score": 5.3,
+   "wanted": false,
+   "category": "frother"
+  },
+  {
+   "rank": 4,
+   "id": "climbing-gym-day-pass",
+   "name": "Climbing gym day pass",
+   "price": [
+    18,
+    30
+   ],
+   "price_band": "$18-30",
+   "kind": "experience",
+   "effort": "low",
+   "personal": 1,
+   "sized": false,
+   "clues": [
+    "bouldering"
+   ],
+   "fit": "in budget",
+   "score": 5.3,
+   "wanted": false,
+   "category": "climb-pass"
+  },
+  {
+   "rank": 5,
+   "id": "insulated-travel-mug",
+   "name": "Insulated travel mug",
+   "price": [
+    18,
+    35
+   ],
+   "price_band": "$18-35",
+   "kind": "thing",
+   "effort": "low",
+   "personal": 1,
+   "sized": false,
+   "clues": [
+    "oat milk",
+    "always cold"
+   ],
+   "fit": "low end fits",
+   "score": 5.38,
+   "wanted": false,
+   "category": "travel-mug"
+  }
+ ],
+ "wildcard": {
+  "rank": null,
+  "id": "hot-cocoa-sampler",
+  "name": "Hot cocoa sampler",
+  "price": [
+   12,
+   25
+  ],
+  "price_band": "$12-25",
+  "kind": "consumable",
+  "effort": "low",
+  "personal": 1,
+  "sized": false,
+  "clues": [
+   "always cold"
+  ],
+  "fit": "in budget",
+  "score": 3.6,
+  "wanted": false,
+  "category": "cocoa"
+ },
+ "diy": {
+  "rank": null,
+  "id": "an-iou-for-a-climbing-session-together-you-bring",
+  "name": "An IOU for a climbing session together (you bring the snacks)",
+  "price": [
+   0,
+   10
+  ],
+  "price_band": "$0-10",
+  "kind": "diy",
+  "effort": "low",
+  "personal": 2,
+  "sized": false,
+  "clues": [
+   "bouldering"
+  ],
+  "fit": "in budget",
+  "score": 4.9,
+  "wanted": false,
+  "category": "diy-climb"
+ },
+ "excluded": [
+  {
+   "name": "Chalk bag with a refillable chalk ball",
+   "reason": "already has: 'already has a chalk bag'"
+  },
+  {
+   "name": "Scented candle",
+   "reason": "dislike: 'Hates candles (allergies)'"
+  }
+ ],
+ "card": {
+  "tone": "Warm and casual. One specific nod to a clue. Sign with your first name.",
+  "versions": [
+   "sweet",
+   "funny"
+  ],
+  "hooks": [
+   "bouldering",
+   "always cold",
+   "oat milk"
+  ],
+  "max_words": 60,
+  "banned": [
+   "another trip around the sun",
+   "hope your day is as special as you are",
+   "as special as you are",
+   "here's to many more",
+   "age is just a number",
+   "not getting older",
+   "getting better with age",
+   "over the hill",
+   "words can't express",
+   "words cannot express",
+   "from the bottom of my heart",
+   "live laugh love",
+   "all your wishes come true",
+   "special day for a special person",
+   "you deserve the world",
+   "you deserve it all",
+   "the best is yet to come",
+   "enjoy your special day",
+   "have a blessed day",
+   "hbd",
+   "wishing you all the best",
+   "thinking of you at this time",
+   "it's the thought that counts",
+   "treat yourself",
+   "you're one in a million"
+  ],
+  "name": "Maya",
+  "pronoun": "she"
+ },
+ "before_you_buy": [
+  "Check current prices before you buy: these are rough bands, not live prices.",
+  "It's 3 days away: check the delivery date before you order, or pick it up locally.",
+  "Some bands run past the budget: aim for the low end."
+ ],
+ "questions": [],
+ "allowed_prices": [
+  0,
+  10,
+  12,
+  18,
+  25,
+  30,
+  35
+ ]
+}

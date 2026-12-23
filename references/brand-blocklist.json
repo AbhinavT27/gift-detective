@@ -1,0 +1,10 @@
+{
+ "_note": "Gift ideas stay generic: no store or brand names in a reply (they read as ads and go stale). Matched as whole words, case-insensitive.",
+ "brands": ["amazon", "etsy", "target", "walmart", "costco", "ikea", "apple", "airpods", "ipad", "kindle", "starbucks", "dunkin",
+  "yeti", "stanley", "hydro flask", "owala", "lego", "nike", "adidas", "lululemon", "patagonia", "north face", "uggs", "ugg",
+  "sephora", "ulta", "bath & body works", "le creuset", "nespresso", "keurig", "spotify", "audible", "netflix", "disney",
+  "nintendo", "playstation", "xbox", "steam", "bose", "jbl", "sony", "samsung", "fitbit", "garmin", "theragun", "hyperice",
+  "instax", "polaroid", "cricut", "masterclass", "uncommon goods", "best buy", "williams sonoma", "crate & barrel",
+  "rei", "trader joe's", "whole foods", "doordash", "uber eats", "ticketmaster", "groupon", "barnes & noble", "squishmallow",
+  "funko", "pandora", "tiffany", "kate spade", "coach", "weber", "traeger", "meater", "solo stove", "blue apron", "hellofresh"]
+}

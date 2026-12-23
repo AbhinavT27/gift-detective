@@ -1,0 +1,4528 @@
+{
+ "_note": "Generic gift ideas. Prices are rough US-dollar bands for planning only, never live prices. No brands, no links.",
+ "items": [
+  {
+   "id": "rechargeable-hand-warmers",
+   "name": "Rechargeable hand warmers",
+   "price": [
+    18,
+    30
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "teen+",
+   "category": "hand-warmer",
+   "tags": [
+    "warmth",
+    "cold-weather",
+    "outdoors",
+    "climbing",
+    "hiking",
+    "skiing",
+    "commute",
+    "gadget"
+   ],
+   "effort": "low",
+   "keys": [
+    "hand warmer"
+   ],
+   "occasions": [],
+   "safe": true
+  },
+  {
+   "id": "heated-throw-blanket",
+   "name": "Heated throw blanket",
+   "price": [
+    40,
+    90
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "teen+",
+   "category": "blanket",
+   "tags": [
+    "warmth",
+    "cozy",
+    "home",
+    "sleep"
+   ],
+   "effort": "low",
+   "keys": [
+    "heated blanket",
+    "heated throw"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "sherpa-lined-fleece-blanket",
+   "name": "Sherpa-lined fleece blanket",
+   "price": [
+    25,
+    50
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "all",
+   "category": "blanket",
+   "tags": [
+    "warmth",
+    "cozy",
+    "home",
+    "sleep"
+   ],
+   "effort": "low",
+   "keys": [
+    "blanket",
+    "throw"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "wool-hiking-socks-2-pack",
+   "name": "Wool hiking socks (2-pack)",
+   "price": [
+    18,
+    35
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "all",
+   "category": "socks",
+   "tags": [
+    "warmth",
+    "cold-weather",
+    "hiking",
+    "outdoors",
+    "climbing",
+    "skiing"
+   ],
+   "effort": "low",
+   "keys": [
+    "socks",
+    "wool socks"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "fleece-lined-slippers",
+   "name": "Fleece-lined slippers",
+   "price": [
+    25,
+    50
+   ],
+   "kind": "thing",
+   "personal": 2,
+   "ages": "all",
+   "category": "slippers",
+   "tags": [
+    "warmth",
+    "cozy",
+    "home"
+   ],
+   "effort": "low",
+   "keys": [
+    "slippers"
+   ],
+   "occasions": [],
+   "sized": true
+  },
+  {
+   "id": "touchscreen-knit-gloves",
+   "name": "Touchscreen knit gloves",
+   "price": [
+    12,
+    25
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "all",
+   "category": "gloves",
+   "tags": [
+    "warmth",
+    "cold-weather",
+    "commute"
+   ],
+   "effort": "low",
+   "keys": [
+    "gloves"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "microwavable-neck-heat-wrap",
+   "name": "Microwavable neck heat wrap",
+   "price": [
+    15,
+    30
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "all",
+   "category": "heat-wrap",
+   "tags": [
+    "warmth",
+    "self-care",
+    "stress",
+    "cozy",
+    "wellness"
+   ],
+   "effort": "low",
+   "keys": [
+    "heat wrap",
+    "heating pad",
+    "neck wrap"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "insulated-travel-mug",
+   "name": "Insulated travel mug",
+   "price": [
+    18,
+    35
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "all",
+   "category": "travel-mug",
+   "tags": [
+    "coffee",
+    "tea",
+    "commute",
+    "warmth",
+    "outdoors",
+    "office"
+   ],
+   "effort": "low",
+   "keys": [
+    "travel mug",
+    "thermos",
+    "tumbler"
+   ],
+   "occasions": [],
+   "safe": true
+  },
+  {
+   "id": "hot-cocoa-sampler",
+   "name": "Hot cocoa sampler",
+   "price": [
+    12,
+    25
+   ],
+   "kind": "consumable",
+   "personal": 1,
+   "ages": "all",
+   "category": "cocoa",
+   "tags": [
+    "warmth",
+    "sweets",
+    "chocolate",
+    "cozy",
+    "cold-weather"
+   ],
+   "effort": "low",
+   "keys": [
+    "cocoa",
+    "hot chocolate"
+   ],
+   "occasions": [],
+   "safe": true
+  },
+  {
+   "id": "cozy-knit-beanie",
+   "name": "Cozy knit beanie",
+   "price": [
+    12,
+    25
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "all",
+   "category": "beanie",
+   "tags": [
+    "warmth",
+    "cold-weather",
+    "climbing",
+    "outdoors",
+    "skiing",
+    "fashion"
+   ],
+   "effort": "low",
+   "keys": [
+    "beanie",
+    "hat"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "pour-over-coffee-starter-set",
+   "name": "Pour-over coffee starter set",
+   "price": [
+    25,
+    50
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "teen+",
+   "category": "coffee-gear",
+   "tags": [
+    "coffee",
+    "cooking",
+    "home"
+   ],
+   "effort": "low",
+   "keys": [
+    "pour over",
+    "pour-over",
+    "coffee maker"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "small-batch-coffee-bean-sampler",
+   "name": "Small-batch coffee bean sampler",
+   "price": [
+    18,
+    40
+   ],
+   "kind": "consumable",
+   "personal": 1,
+   "ages": "teen+",
+   "category": "coffee-beans",
+   "tags": [
+    "coffee",
+    "foodie",
+    "office"
+   ],
+   "effort": "low",
+   "keys": [
+    "coffee beans",
+    "coffee sampler"
+   ],
+   "occasions": [],
+   "safe": true
+  },
+  {
+   "id": "cold-brew-pitcher",
+   "name": "Cold brew pitcher",
+   "price": [
+    18,
+    35
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "teen+",
+   "category": "cold-brew",
+   "tags": [
+    "coffee",
+    "hot-weather",
+    "home"
+   ],
+   "effort": "low",
+   "keys": [
+    "cold brew maker",
+    "cold brew pitcher"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "coffee-subscription-3-months",
+   "name": "Coffee subscription (3 months)",
+   "price": [
+    45,
+    90
+   ],
+   "kind": "consumable",
+   "personal": 2,
+   "ages": "adult",
+   "category": "coffee-sub",
+   "tags": [
+    "coffee",
+    "foodie"
+   ],
+   "effort": "low",
+   "keys": [
+    "coffee subscription"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "loose-leaf-tea-sampler",
+   "name": "Loose-leaf tea sampler",
+   "price": [
+    15,
+    30
+   ],
+   "kind": "consumable",
+   "personal": 1,
+   "ages": "all",
+   "category": "tea",
+   "tags": [
+    "tea",
+    "cozy",
+    "self-care"
+   ],
+   "effort": "low",
+   "keys": [
+    "tea sampler",
+    "loose leaf"
+   ],
+   "occasions": [],
+   "safe": true
+  },
+  {
+   "id": "tea-infuser-mug-with-lid",
+   "name": "Tea infuser mug with lid",
+   "price": [
+    15,
+    28
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "all",
+   "category": "tea-mug",
+   "tags": [
+    "tea",
+    "wfh",
+    "office"
+   ],
+   "effort": "low",
+   "keys": [
+    "infuser",
+    "tea mug"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "handheld-milk-frother",
+   "name": "Handheld milk frother",
+   "price": [
+    10,
+    25
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "teen+",
+   "category": "frother",
+   "tags": [
+    "coffee",
+    "home"
+   ],
+   "effort": "low",
+   "keys": [
+    "frother"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "custom-mug-printed-with-an-inside-joke",
+   "name": "Custom mug printed with an inside joke",
+   "price": [
+    15,
+    28
+   ],
+   "kind": "thing",
+   "personal": 2,
+   "ages": "all",
+   "category": "custom-mug",
+   "tags": [
+    "humor",
+    "coffee",
+    "tea",
+    "sentimental"
+   ],
+   "effort": "low",
+   "keys": [
+    "custom mug"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "self-watering-planter",
+   "name": "Self-watering planter",
+   "price": [
+    20,
+    40
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "all",
+   "category": "planter",
+   "tags": [
+    "plants",
+    "home",
+    "decor"
+   ],
+   "effort": "low",
+   "keys": [
+    "planter",
+    "pot"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "low-light-houseplant-in-a-nice-pot",
+   "name": "Low-light houseplant in a nice pot",
+   "price": [
+    20,
+    45
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "all",
+   "category": "houseplant",
+   "tags": [
+    "plants",
+    "decor",
+    "home",
+    "new-home",
+    "wfh"
+   ],
+   "effort": "low",
+   "keys": [
+    "houseplant"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "plant-care-kit-mister-snips-plant-food",
+   "name": "Plant care kit (mister, snips, plant food)",
+   "price": [
+    12,
+    25
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "all",
+   "category": "plant-care",
+   "tags": [
+    "plants",
+    "gardening"
+   ],
+   "effort": "low",
+   "keys": [
+    "plant care",
+    "mister"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "herb-garden-starter-kit",
+   "name": "Herb garden starter kit",
+   "price": [
+    18,
+    35
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "all",
+   "category": "herbs",
+   "tags": [
+    "plants",
+    "gardening",
+    "cooking"
+   ],
+   "effort": "low",
+   "keys": [
+    "herb kit",
+    "herb garden"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "propagation-station-glass-vials-on-a-stand",
+   "name": "Propagation station (glass vials on a stand)",
+   "price": [
+    20,
+    40
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "all",
+   "category": "propagation",
+   "tags": [
+    "plants",
+    "decor",
+    "home"
+   ],
+   "effort": "low",
+   "keys": [
+    "propagation"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "gardening-gloves-and-hand-tool-set",
+   "name": "Gardening gloves and hand tool set",
+   "price": [
+    20,
+    45
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "all",
+   "category": "garden-tools",
+   "tags": [
+    "gardening",
+    "outdoors"
+   ],
+   "effort": "low",
+   "keys": [
+    "gardening gloves",
+    "garden tools"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "seed-collection-for-a-cutting-garden",
+   "name": "Seed collection for a cutting garden",
+   "price": [
+    8,
+    20
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "all",
+   "category": "seeds",
+   "tags": [
+    "gardening",
+    "nature"
+   ],
+   "effort": "low",
+   "keys": [
+    "seeds"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "regional-bird-or-wildflower-field-guide",
+   "name": "Regional bird or wildflower field guide",
+   "price": [
+    15,
+    30
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "all",
+   "category": "field-guide",
+   "tags": [
+    "nature",
+    "birds",
+    "hiking",
+    "reading"
+   ],
+   "effort": "low",
+   "keys": [
+    "field guide"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "personalized-dog-collar-or-id-tag",
+   "name": "Personalized dog collar or ID tag",
+   "price": [
+    15,
+    35
+   ],
+   "kind": "thing",
+   "personal": 2,
+   "ages": "all",
+   "category": "dog-collar",
+   "tags": [
+    "dog",
+    "pets"
+   ],
+   "effort": "low",
+   "keys": [
+    "collar",
+    "dog tag"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "treat-puzzle-toy-for-their-dog",
+   "name": "Treat puzzle toy for their dog",
+   "price": [
+    12,
+    30
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "all",
+   "category": "dog-toy",
+   "tags": [
+    "dog",
+    "pets",
+    "humor"
+   ],
+   "effort": "low",
+   "keys": [
+    "dog toy",
+    "puzzle toy"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "gourmet-dog-treat-box",
+   "name": "Gourmet dog treat box",
+   "price": [
+    15,
+    30
+   ],
+   "kind": "consumable",
+   "personal": 1,
+   "ages": "all",
+   "category": "dog-treats",
+   "tags": [
+    "dog",
+    "pets"
+   ],
+   "effort": "low",
+   "keys": [
+    "dog treats"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "custom-illustrated-pet-portrait",
+   "name": "Custom illustrated pet portrait",
+   "price": [
+    40,
+    120
+   ],
+   "kind": "thing",
+   "personal": 2,
+   "ages": "all",
+   "category": "pet-portrait",
+   "tags": [
+    "dog",
+    "cat",
+    "pets",
+    "sentimental",
+    "art"
+   ],
+   "effort": "medium",
+   "keys": [
+    "pet portrait"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "interactive-cat-toy-set",
+   "name": "Interactive cat toy set",
+   "price": [
+    12,
+    30
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "all",
+   "category": "cat-toy",
+   "tags": [
+    "cat",
+    "pets"
+   ],
+   "effort": "low",
+   "keys": [
+    "cat toy"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "cat-window-perch",
+   "name": "Cat window perch",
+   "price": [
+    25,
+    50
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "all",
+   "category": "cat-perch",
+   "tags": [
+    "cat",
+    "pets",
+    "home"
+   ],
+   "effort": "low",
+   "keys": [
+    "cat perch"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "hands-free-dog-walking-leash",
+   "name": "Hands-free dog walking leash",
+   "price": [
+    20,
+    40
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "all",
+   "category": "dog-leash",
+   "tags": [
+    "dog",
+    "running",
+    "fitness",
+    "outdoors"
+   ],
+   "effort": "low",
+   "keys": [
+    "leash"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "socks-printed-with-their-pet-s-face",
+   "name": "Socks printed with their pet's face",
+   "price": [
+    15,
+    30
+   ],
+   "kind": "thing",
+   "personal": 2,
+   "ages": "all",
+   "category": "pet-socks",
+   "tags": [
+    "dog",
+    "cat",
+    "pets",
+    "humor"
+   ],
+   "effort": "low",
+   "keys": [
+    "pet socks"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "vinyl-record-by-an-artist-they-love",
+   "name": "Vinyl record by an artist they love",
+   "price": [
+    25,
+    45
+   ],
+   "kind": "thing",
+   "personal": 2,
+   "ages": "all",
+   "category": "vinyl-record",
+   "tags": [
+    "music",
+    "vinyl",
+    "jazz"
+   ],
+   "effort": "low",
+   "keys": [
+    "record",
+    "vinyl"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "vinyl-record-cleaning-kit",
+   "name": "Vinyl record cleaning kit",
+   "price": [
+    15,
+    30
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "all",
+   "category": "vinyl-care",
+   "tags": [
+    "vinyl",
+    "music"
+   ],
+   "effort": "low",
+   "keys": [
+    "record cleaning"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "night-at-a-jazz-club-for-two",
+   "name": "Night at a jazz club for two",
+   "price": [
+    60,
+    150
+   ],
+   "kind": "experience",
+   "personal": 2,
+   "ages": "21+",
+   "category": "jazz-night",
+   "tags": [
+    "jazz",
+    "music",
+    "concerts"
+   ],
+   "effort": "low",
+   "keys": [
+    "jazz club"
+   ],
+   "occasions": [],
+   "wildcard": true
+  },
+  {
+   "id": "concert-tickets-for-an-artist-they-like",
+   "name": "Concert tickets for an artist they like",
+   "price": [
+    50,
+    200
+   ],
+   "kind": "experience",
+   "personal": 2,
+   "ages": "teen+",
+   "category": "concert",
+   "tags": [
+    "music",
+    "concerts"
+   ],
+   "effort": "low",
+   "keys": [
+    "concert tickets"
+   ],
+   "occasions": [],
+   "wildcard": true
+  },
+  {
+   "id": "portable-waterproof-speaker",
+   "name": "Portable waterproof speaker",
+   "price": [
+    30,
+    80
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "teen+",
+   "category": "speaker",
+   "tags": [
+    "music",
+    "gadget",
+    "outdoors",
+    "picnic",
+    "beach",
+    "tech",
+    "grilling"
+   ],
+   "effort": "low",
+   "keys": [
+    "speaker"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "framed-classic-album-cover-or-jazz-poster-print",
+   "name": "Framed classic album-cover or jazz poster print",
+   "price": [
+    25,
+    60
+   ],
+   "kind": "thing",
+   "personal": 2,
+   "ages": "all",
+   "category": "music-print",
+   "tags": [
+    "music",
+    "jazz",
+    "decor",
+    "art"
+   ],
+   "effort": "low",
+   "keys": [
+    "poster",
+    "album print"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "guitar-accessories-kit-picks-strap-capo",
+   "name": "Guitar accessories kit (picks, strap, capo)",
+   "price": [
+    15,
+    35
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "all",
+   "category": "guitar-acc",
+   "tags": [
+    "guitar",
+    "music"
+   ],
+   "effort": "low",
+   "keys": [
+    "capo",
+    "guitar picks"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "a-few-music-lessons",
+   "name": "A few music lessons",
+   "price": [
+    60,
+    150
+   ],
+   "kind": "experience",
+   "personal": 2,
+   "ages": "all",
+   "category": "music-lessons",
+   "tags": [
+    "music",
+    "guitar",
+    "learning",
+    "retirement"
+   ],
+   "effort": "low",
+   "keys": [
+    "music lessons",
+    "guitar lessons"
+   ],
+   "occasions": [],
+   "wildcard": true
+  },
+  {
+   "id": "noise-cancelling-earbuds",
+   "name": "Noise-cancelling earbuds",
+   "price": [
+    50,
+    150
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "teen+",
+   "category": "earbuds",
+   "tags": [
+    "music",
+    "tech",
+    "commute",
+    "gadget",
+    "podcasts",
+    "student"
+   ],
+   "effort": "low",
+   "keys": [
+    "earbuds",
+    "headphones"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "jazz-history-book-or-musician-biography",
+   "name": "Jazz history book or musician biography",
+   "price": [
+    15,
+    35
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "all",
+   "category": "music-book",
+   "tags": [
+    "jazz",
+    "music",
+    "history",
+    "reading"
+   ],
+   "effort": "low",
+   "keys": [
+    "jazz book"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "wireless-meat-thermometer",
+   "name": "Wireless meat thermometer",
+   "price": [
+    30,
+    80
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "adult",
+   "category": "thermometer",
+   "tags": [
+    "grilling",
+    "cooking",
+    "gadget",
+    "meat"
+   ],
+   "effort": "low",
+   "keys": [
+    "meat thermometer",
+    "thermometer"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "grilling-spice-rub-collection",
+   "name": "Grilling spice rub collection",
+   "price": [
+    15,
+    35
+   ],
+   "kind": "consumable",
+   "personal": 1,
+   "ages": "all",
+   "category": "rubs",
+   "tags": [
+    "grilling",
+    "cooking",
+    "spicy",
+    "foodie"
+   ],
+   "effort": "low",
+   "keys": [
+    "spice rub",
+    "rubs"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "engraved-cutting-board",
+   "name": "Engraved cutting board",
+   "price": [
+    30,
+    70
+   ],
+   "kind": "thing",
+   "personal": 2,
+   "ages": "all",
+   "category": "cutting-board",
+   "tags": [
+    "cooking",
+    "grilling",
+    "sentimental",
+    "new-home",
+    "hosting"
+   ],
+   "effort": "low",
+   "keys": [
+    "cutting board"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "smoking-wood-chips-sampler",
+   "name": "Smoking wood chips sampler",
+   "price": [
+    15,
+    30
+   ],
+   "kind": "consumable",
+   "personal": 1,
+   "ages": "adult",
+   "category": "wood-chips",
+   "tags": [
+    "grilling",
+    "meat"
+   ],
+   "effort": "low",
+   "keys": [
+    "wood chips"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "barbecue-cookbook",
+   "name": "Barbecue cookbook",
+   "price": [
+    20,
+    40
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "all",
+   "category": "bbq-book",
+   "tags": [
+    "grilling",
+    "cooking",
+    "foodie",
+    "reading"
+   ],
+   "effort": "low",
+   "keys": [
+    "bbq cookbook",
+    "barbecue cookbook"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "grill-tool-set-with-case",
+   "name": "Grill tool set with case",
+   "price": [
+    30,
+    70
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "adult",
+   "category": "grill-tools",
+   "tags": [
+    "grilling"
+   ],
+   "effort": "low",
+   "keys": [
+    "grill tools",
+    "grill set"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "barbecue-or-pitmaster-class",
+   "name": "Barbecue or pitmaster class",
+   "price": [
+    60,
+    150
+   ],
+   "kind": "experience",
+   "personal": 2,
+   "ages": "adult",
+   "category": "bbq-class",
+   "tags": [
+    "grilling",
+    "cooking",
+    "learning",
+    "meat"
+   ],
+   "effort": "low",
+   "keys": [
+    "bbq class",
+    "barbecue class"
+   ],
+   "occasions": [],
+   "wildcard": true
+  },
+  {
+   "id": "cooking-class-for-two",
+   "name": "Cooking class for two",
+   "price": [
+    70,
+    180
+   ],
+   "kind": "experience",
+   "personal": 2,
+   "ages": "teen+",
+   "category": "cooking-class",
+   "tags": [
+    "cooking",
+    "foodie",
+    "learning"
+   ],
+   "effort": "low",
+   "keys": [
+    "cooking class"
+   ],
+   "occasions": [],
+   "wildcard": true
+  },
+  {
+   "id": "hot-sauce-tasting-set",
+   "name": "Hot sauce tasting set",
+   "price": [
+    15,
+    35
+   ],
+   "kind": "consumable",
+   "personal": 1,
+   "ages": "teen+",
+   "category": "hot-sauce",
+   "tags": [
+    "spicy",
+    "foodie",
+    "grilling"
+   ],
+   "effort": "low",
+   "keys": [
+    "hot sauce"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "cast-iron-skillet",
+   "name": "Cast iron skillet",
+   "price": [
+    25,
+    60
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "adult",
+   "category": "skillet",
+   "tags": [
+    "cooking",
+    "new-home"
+   ],
+   "effort": "low",
+   "keys": [
+    "skillet",
+    "cast iron"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "olive-oil-and-vinegar-tasting-set",
+   "name": "Olive oil and vinegar tasting set",
+   "price": [
+    25,
+    50
+   ],
+   "kind": "consumable",
+   "personal": 1,
+   "ages": "adult",
+   "category": "olive-oil",
+   "tags": [
+    "cooking",
+    "foodie",
+    "hosting"
+   ],
+   "effort": "low",
+   "keys": [
+    "olive oil"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "pasta-making-kit",
+   "name": "Pasta-making kit",
+   "price": [
+    25,
+    60
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "teen+",
+   "category": "pasta",
+   "tags": [
+    "cooking",
+    "foodie"
+   ],
+   "effort": "low",
+   "keys": [
+    "pasta"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "personalized-linen-apron",
+   "name": "Personalized linen apron",
+   "price": [
+    25,
+    50
+   ],
+   "kind": "thing",
+   "personal": 2,
+   "ages": "all",
+   "category": "apron",
+   "tags": [
+    "cooking",
+    "baking",
+    "grilling"
+   ],
+   "effort": "low",
+   "keys": [
+    "apron"
+   ],
+   "occasions": [],
+   "sized": true
+  },
+  {
+   "id": "baking-flavors-sampler-vanilla-spices",
+   "name": "Baking flavors sampler (vanilla, spices)",
+   "price": [
+    20,
+    40
+   ],
+   "kind": "consumable",
+   "personal": 1,
+   "ages": "all",
+   "category": "baking-ing",
+   "tags": [
+    "baking",
+    "foodie"
+   ],
+   "effort": "low",
+   "keys": [
+    "vanilla",
+    "baking sampler"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "cookie-cutter-and-decorating-set",
+   "name": "Cookie cutter and decorating set",
+   "price": [
+    15,
+    30
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "all",
+   "category": "baking-kit",
+   "tags": [
+    "baking",
+    "crafts",
+    "kids"
+   ],
+   "effort": "low",
+   "keys": [
+    "cookie cutters"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "artisan-chocolate-tasting-box",
+   "name": "Artisan chocolate tasting box",
+   "price": [
+    20,
+    45
+   ],
+   "kind": "consumable",
+   "personal": 1,
+   "ages": "all",
+   "category": "chocolate",
+   "tags": [
+    "chocolate",
+    "sweets",
+    "foodie"
+   ],
+   "effort": "low",
+   "keys": [
+    "chocolate"
+   ],
+   "occasions": [],
+   "safe": true
+  },
+  {
+   "id": "nostalgia-candy-box-from-their-childhood",
+   "name": "Nostalgia candy box from their childhood",
+   "price": [
+    20,
+    40
+   ],
+   "kind": "consumable",
+   "personal": 2,
+   "ages": "all",
+   "category": "nostalgia-candy",
+   "tags": [
+    "sweets",
+    "sentimental",
+    "humor"
+   ],
+   "effort": "low",
+   "keys": [
+    "candy box"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "international-snack-box",
+   "name": "International snack box",
+   "price": [
+    20,
+    45
+   ],
+   "kind": "consumable",
+   "personal": 1,
+   "ages": "all",
+   "category": "snack-box",
+   "tags": [
+    "snacks",
+    "foodie",
+    "travel"
+   ],
+   "effort": "low",
+   "keys": [
+    "snack box"
+   ],
+   "occasions": [],
+   "safe": true
+  },
+  {
+   "id": "wine-from-a-region-they-love-with-a-stopper",
+   "name": "Wine from a region they love, with a stopper",
+   "price": [
+    25,
+    60
+   ],
+   "kind": "consumable",
+   "personal": 1,
+   "ages": "21+",
+   "category": "wine",
+   "tags": [
+    "wine",
+    "alcohol",
+    "hosting"
+   ],
+   "effort": "low",
+   "keys": [
+    "wine"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "cocktail-kit-with-recipe-cards",
+   "name": "Cocktail kit with recipe cards",
+   "price": [
+    30,
+    60
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "21+",
+   "category": "cocktail",
+   "tags": [
+    "cocktails",
+    "alcohol",
+    "hosting"
+   ],
+   "effort": "low",
+   "keys": [
+    "cocktail kit",
+    "bar set"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "craft-beer-sampler",
+   "name": "Craft beer sampler",
+   "price": [
+    20,
+    45
+   ],
+   "kind": "consumable",
+   "personal": 1,
+   "ages": "21+",
+   "category": "beer",
+   "tags": [
+    "beer",
+    "alcohol"
+   ],
+   "effort": "low",
+   "keys": [
+    "beer"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "whiskey-stones-and-two-rocks-glasses",
+   "name": "Whiskey stones and two rocks glasses",
+   "price": [
+    20,
+    45
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "21+",
+   "category": "rocks-glasses",
+   "tags": [
+    "cocktails",
+    "alcohol",
+    "hosting"
+   ],
+   "effort": "low",
+   "keys": [
+    "whiskey stones",
+    "rocks glasses"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "wine-tasting-outing",
+   "name": "Wine tasting outing",
+   "price": [
+    50,
+    150
+   ],
+   "kind": "experience",
+   "personal": 2,
+   "ages": "21+",
+   "category": "wine-tasting",
+   "tags": [
+    "wine",
+    "alcohol",
+    "travel"
+   ],
+   "effort": "low",
+   "keys": [
+    "wine tasting"
+   ],
+   "occasions": [],
+   "wildcard": true
+  },
+  {
+   "id": "chalk-bag-with-a-refillable-chalk-ball",
+   "name": "Chalk bag with a refillable chalk ball",
+   "price": [
+    15,
+    30
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "teen+",
+   "category": "chalk-bag",
+   "tags": [
+    "climbing",
+    "fitness"
+   ],
+   "effort": "low",
+   "keys": [
+    "chalk bag",
+    "chalk"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "climbing-gym-day-pass",
+   "name": "Climbing gym day pass",
+   "price": [
+    18,
+    30
+   ],
+   "kind": "experience",
+   "personal": 1,
+   "ages": "teen+",
+   "category": "climb-pass",
+   "tags": [
+    "climbing",
+    "fitness"
+   ],
+   "effort": "low",
+   "keys": [
+    "day pass",
+    "climbing pass"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "climbing-gym-punch-card-10-visits",
+   "name": "Climbing gym punch card (10 visits)",
+   "price": [
+    100,
+    180
+   ],
+   "kind": "experience",
+   "personal": 1,
+   "ages": "teen+",
+   "category": "climb-punch",
+   "tags": [
+    "climbing",
+    "fitness"
+   ],
+   "effort": "low",
+   "keys": [
+    "punch card"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "climber-s-hand-repair-balm-and-finger-grip-train",
+   "name": "Climber's hand repair balm and finger grip trainer",
+   "price": [
+    12,
+    28
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "teen+",
+   "category": "climb-care",
+   "tags": [
+    "climbing",
+    "fitness",
+    "self-care"
+   ],
+   "effort": "low",
+   "keys": [
+    "hand balm",
+    "grip trainer"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "bouldering-brush-set",
+   "name": "Bouldering brush set",
+   "price": [
+    8,
+    18
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "teen+",
+   "category": "climb-brush",
+   "tags": [
+    "climbing"
+   ],
+   "effort": "low",
+   "keys": [
+    "climbing brush",
+    "boulder brush"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "compact-massage-gun",
+   "name": "Compact massage gun",
+   "price": [
+    40,
+    100
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "adult",
+   "category": "massage-gun",
+   "tags": [
+    "fitness",
+    "running",
+    "climbing",
+    "wellness",
+    "gadget"
+   ],
+   "effort": "low",
+   "keys": [
+    "massage gun"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "foam-roller",
+   "name": "Foam roller",
+   "price": [
+    15,
+    35
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "all",
+   "category": "foam-roller",
+   "tags": [
+    "fitness",
+    "running",
+    "yoga",
+    "wellness",
+    "climbing"
+   ],
+   "effort": "low",
+   "keys": [
+    "foam roller"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "yoga-mat-and-strap",
+   "name": "Yoga mat and strap",
+   "price": [
+    25,
+    60
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "all",
+   "category": "yoga-mat",
+   "tags": [
+    "yoga",
+    "fitness",
+    "wellness"
+   ],
+   "effort": "low",
+   "keys": [
+    "yoga mat"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "drop-in-class-pack-yoga-spin-or-dance",
+   "name": "Drop-in class pack (yoga, spin or dance)",
+   "price": [
+    40,
+    120
+   ],
+   "kind": "experience",
+   "personal": 1,
+   "ages": "teen+",
+   "category": "class-pack",
+   "tags": [
+    "yoga",
+    "fitness",
+    "wellness",
+    "dance"
+   ],
+   "effort": "low",
+   "keys": [
+    "class pack"
+   ],
+   "occasions": [],
+   "wildcard": true
+  },
+  {
+   "id": "running-belt-for-phone-and-keys",
+   "name": "Running belt for phone and keys",
+   "price": [
+    15,
+    30
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "teen+",
+   "category": "run-belt",
+   "tags": [
+    "running",
+    "fitness"
+   ],
+   "effort": "low",
+   "keys": [
+    "running belt"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "insulated-water-bottle",
+   "name": "Insulated water bottle",
+   "price": [
+    20,
+    40
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "all",
+   "category": "bottle",
+   "tags": [
+    "fitness",
+    "hiking",
+    "climbing",
+    "outdoors",
+    "student",
+    "commute",
+    "yoga",
+    "office"
+   ],
+   "effort": "low",
+   "keys": [
+    "water bottle",
+    "bottle"
+   ],
+   "occasions": [],
+   "safe": true
+  },
+  {
+   "id": "reflective-running-vest-and-clip-light",
+   "name": "Reflective running vest and clip light",
+   "price": [
+    15,
+    35
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "teen+",
+   "category": "run-safety",
+   "tags": [
+    "running",
+    "cycling",
+    "fitness"
+   ],
+   "effort": "low",
+   "keys": [
+    "reflective vest"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "entry-to-a-fun-run-or-local-race",
+   "name": "Entry to a fun run or local race",
+   "price": [
+    30,
+    80
+   ],
+   "kind": "experience",
+   "personal": 1,
+   "ages": "teen+",
+   "category": "race",
+   "tags": [
+    "running",
+    "fitness"
+   ],
+   "effort": "low",
+   "keys": [
+    "race entry"
+   ],
+   "occasions": [],
+   "wildcard": true
+  },
+  {
+   "id": "compact-camping-hammock",
+   "name": "Compact camping hammock",
+   "price": [
+    25,
+    60
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "teen+",
+   "category": "hammock",
+   "tags": [
+    "camping",
+    "hiking",
+    "outdoors",
+    "travel"
+   ],
+   "effort": "low",
+   "keys": [
+    "hammock"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "rechargeable-headlamp",
+   "name": "Rechargeable headlamp",
+   "price": [
+    15,
+    35
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "all",
+   "category": "headlamp",
+   "tags": [
+    "camping",
+    "hiking",
+    "running",
+    "outdoors",
+    "climbing"
+   ],
+   "effort": "low",
+   "keys": [
+    "headlamp"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "national-or-state-park-pass",
+   "name": "National or state park pass",
+   "price": [
+    20,
+    80
+   ],
+   "kind": "experience",
+   "personal": 1,
+   "ages": "all",
+   "category": "park-pass",
+   "tags": [
+    "hiking",
+    "outdoors",
+    "nature",
+    "travel",
+    "retirement"
+   ],
+   "effort": "low",
+   "keys": [
+    "park pass"
+   ],
+   "occasions": [],
+   "wildcard": true
+  },
+  {
+   "id": "trail-guidebook-for-their-area",
+   "name": "Trail guidebook for their area",
+   "price": [
+    15,
+    30
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "all",
+   "category": "trail-guide",
+   "tags": [
+    "hiking",
+    "outdoors",
+    "nature",
+    "reading"
+   ],
+   "effort": "low",
+   "keys": [
+    "trail guide",
+    "guidebook"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "packable-down-vest",
+   "name": "Packable down vest",
+   "price": [
+    40,
+    100
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "all",
+   "category": "vest",
+   "tags": [
+    "warmth",
+    "outdoors",
+    "hiking",
+    "cold-weather",
+    "fashion"
+   ],
+   "effort": "low",
+   "keys": [
+    "vest"
+   ],
+   "occasions": [],
+   "sized": true
+  },
+  {
+   "id": "water-resistant-picnic-blanket",
+   "name": "Water-resistant picnic blanket",
+   "price": [
+    25,
+    50
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "all",
+   "category": "picnic-blanket",
+   "tags": [
+    "picnic",
+    "outdoors",
+    "beach"
+   ],
+   "effort": "low",
+   "keys": [
+    "picnic blanket"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "compact-binoculars",
+   "name": "Compact binoculars",
+   "price": [
+    40,
+    120
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "all",
+   "category": "binoculars",
+   "tags": [
+    "birds",
+    "nature",
+    "hiking",
+    "travel"
+   ],
+   "effort": "low",
+   "keys": [
+    "binoculars"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "bird-feeder-and-a-bag-of-seed",
+   "name": "Bird feeder and a bag of seed",
+   "price": [
+    20,
+    50
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "all",
+   "category": "bird-feeder",
+   "tags": [
+    "birds",
+    "gardening",
+    "nature"
+   ],
+   "effort": "low",
+   "keys": [
+    "bird feeder"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "bike-light-set",
+   "name": "Bike light set",
+   "price": [
+    15,
+    40
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "teen+",
+   "category": "bike-light",
+   "tags": [
+    "cycling",
+    "commute"
+   ],
+   "effort": "low",
+   "keys": [
+    "bike light"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "bike-repair-multi-tool",
+   "name": "Bike repair multi-tool",
+   "price": [
+    15,
+    35
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "teen+",
+   "category": "bike-tool",
+   "tags": [
+    "cycling",
+    "diy-tools"
+   ],
+   "effort": "low",
+   "keys": [
+    "bike tool",
+    "multi-tool"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "next-book-by-an-author-they-love",
+   "name": "Next book by an author they love",
+   "price": [
+    15,
+    30
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "all",
+   "category": "book",
+   "tags": [
+    "reading"
+   ],
+   "effort": "low",
+   "keys": [
+    "book",
+    "novel"
+   ],
+   "occasions": [],
+   "safe": true
+  },
+  {
+   "id": "bookstore-gift-card-tucked-into-a-handwritten-re",
+   "name": "Bookstore gift card tucked into a handwritten recommendation",
+   "price": [
+    20,
+    50
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "all",
+   "category": "book-card",
+   "tags": [
+    "reading"
+   ],
+   "effort": "low",
+   "keys": [
+    "bookstore gift card"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "rechargeable-clip-on-book-light",
+   "name": "Rechargeable clip-on book light",
+   "price": [
+    12,
+    25
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "all",
+   "category": "book-light",
+   "tags": [
+    "reading",
+    "sleep"
+   ],
+   "effort": "low",
+   "keys": [
+    "book light",
+    "reading light"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "book-subscription-3-months",
+   "name": "Book subscription (3 months)",
+   "price": [
+    45,
+    90
+   ],
+   "kind": "thing",
+   "personal": 2,
+   "ages": "teen+",
+   "category": "book-sub",
+   "tags": [
+    "reading"
+   ],
+   "effort": "low",
+   "keys": [
+    "book subscription"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "personal-library-embosser",
+   "name": "Personal library embosser",
+   "price": [
+    25,
+    50
+   ],
+   "kind": "thing",
+   "personal": 2,
+   "ages": "all",
+   "category": "embosser",
+   "tags": [
+    "reading",
+    "sentimental"
+   ],
+   "effort": "low",
+   "keys": [
+    "embosser",
+    "bookplate"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "good-notebook-and-a-really-nice-pen",
+   "name": "Good notebook and a really nice pen",
+   "price": [
+    18,
+    40
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "all",
+   "category": "notebook",
+   "tags": [
+    "writing",
+    "journaling",
+    "student",
+    "work",
+    "office"
+   ],
+   "effort": "low",
+   "keys": [
+    "notebook",
+    "pen"
+   ],
+   "occasions": [],
+   "safe": true
+  },
+  {
+   "id": "guided-prompt-journal",
+   "name": "Guided prompt journal",
+   "price": [
+    12,
+    25
+   ],
+   "kind": "thing",
+   "personal": 2,
+   "ages": "teen+",
+   "category": "journal",
+   "tags": [
+    "journaling",
+    "writing",
+    "wellness",
+    "self-care"
+   ],
+   "effort": "low",
+   "keys": [
+    "journal"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "fountain-pen-starter-set",
+   "name": "Fountain pen starter set",
+   "price": [
+    20,
+    50
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "teen+",
+   "category": "fountain-pen",
+   "tags": [
+    "writing",
+    "journaling"
+   ],
+   "effort": "low",
+   "keys": [
+    "fountain pen"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "audiobook-gift-membership",
+   "name": "Audiobook gift membership",
+   "price": [
+    15,
+    45
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "all",
+   "category": "audiobook",
+   "tags": [
+    "reading",
+    "podcasts",
+    "commute"
+   ],
+   "effort": "low",
+   "keys": [
+    "audiobook"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "watercolor-starter-set",
+   "name": "Watercolor starter set",
+   "price": [
+    20,
+    45
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "all",
+   "category": "watercolor",
+   "tags": [
+    "art",
+    "crafts"
+   ],
+   "effort": "low",
+   "keys": [
+    "watercolor",
+    "paints"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "sketchbook-and-drawing-pencil-set",
+   "name": "Sketchbook and drawing pencil set",
+   "price": [
+    15,
+    35
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "all",
+   "category": "sketchbook",
+   "tags": [
+    "art",
+    "anime"
+   ],
+   "effort": "low",
+   "keys": [
+    "sketchbook",
+    "pencils"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "pottery-or-painting-class",
+   "name": "Pottery or painting class",
+   "price": [
+    50,
+    120
+   ],
+   "kind": "experience",
+   "personal": 2,
+   "ages": "teen+",
+   "category": "art-class",
+   "tags": [
+    "art",
+    "crafts",
+    "learning"
+   ],
+   "effort": "low",
+   "keys": [
+    "pottery class",
+    "painting class"
+   ],
+   "occasions": [],
+   "wildcard": true
+  },
+  {
+   "id": "modern-embroidery-kit",
+   "name": "Modern embroidery kit",
+   "price": [
+    15,
+    30
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "teen+",
+   "category": "embroidery",
+   "tags": [
+    "crafts",
+    "knitting"
+   ],
+   "effort": "low",
+   "keys": [
+    "embroidery kit"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "premium-yarn-bundle",
+   "name": "Premium yarn bundle",
+   "price": [
+    20,
+    50
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "all",
+   "category": "yarn",
+   "tags": [
+    "knitting",
+    "crafts"
+   ],
+   "effort": "low",
+   "keys": [
+    "yarn"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "paint-by-numbers-kit-made-from-their-own-photo",
+   "name": "Paint-by-numbers kit made from their own photo",
+   "price": [
+    30,
+    70
+   ],
+   "kind": "thing",
+   "personal": 2,
+   "ages": "teen+",
+   "category": "custom-pbn",
+   "tags": [
+    "art",
+    "crafts",
+    "pets",
+    "sentimental"
+   ],
+   "effort": "low",
+   "keys": [
+    "paint by numbers"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "instant-camera-with-a-film-pack",
+   "name": "Instant camera with a film pack",
+   "price": [
+    60,
+    120
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "all",
+   "category": "instant-camera",
+   "tags": [
+    "photography",
+    "sentimental",
+    "travel",
+    "gadget"
+   ],
+   "effort": "low",
+   "keys": [
+    "instant camera",
+    "camera"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "clip-on-phone-lens-kit",
+   "name": "Clip-on phone lens kit",
+   "price": [
+    15,
+    40
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "teen+",
+   "category": "phone-lens",
+   "tags": [
+    "photography",
+    "travel",
+    "tech"
+   ],
+   "effort": "low",
+   "keys": [
+    "lens kit"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "printed-photo-book-of-shared-memories",
+   "name": "Printed photo book of shared memories",
+   "price": [
+    25,
+    60
+   ],
+   "kind": "thing",
+   "personal": 3,
+   "ages": "all",
+   "category": "photo-book",
+   "tags": [
+    "sentimental",
+    "photography",
+    "family",
+    "retirement"
+   ],
+   "effort": "medium",
+   "keys": [
+    "photo book",
+    "photo album"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "digital-photo-frame-loaded-with-family-photos",
+   "name": "Digital photo frame loaded with family photos",
+   "price": [
+    60,
+    150
+   ],
+   "kind": "thing",
+   "personal": 3,
+   "ages": "all",
+   "category": "photo-frame",
+   "tags": [
+    "sentimental",
+    "family",
+    "tech",
+    "retirement"
+   ],
+   "effort": "medium",
+   "keys": [
+    "digital frame",
+    "photo frame"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "cooperative-board-game",
+   "name": "Cooperative board game",
+   "price": [
+    25,
+    50
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "all",
+   "category": "board-game",
+   "tags": [
+    "board-games",
+    "hosting",
+    "family"
+   ],
+   "effort": "low",
+   "keys": [
+    "board game"
+   ],
+   "occasions": [],
+   "safe": true
+  },
+  {
+   "id": "party-card-game",
+   "name": "Party card game",
+   "price": [
+    15,
+    30
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "teen+",
+   "category": "party-game",
+   "tags": [
+    "board-games",
+    "humor",
+    "hosting"
+   ],
+   "effort": "low",
+   "keys": [
+    "card game",
+    "party game"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "1000-piece-jigsaw-puzzle",
+   "name": "1000-piece jigsaw puzzle",
+   "price": [
+    15,
+    30
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "all",
+   "category": "jigsaw",
+   "tags": [
+    "puzzles",
+    "cozy"
+   ],
+   "effort": "low",
+   "keys": [
+    "jigsaw",
+    "puzzle"
+   ],
+   "occasions": [],
+   "safe": true
+  },
+  {
+   "id": "crossword-or-logic-puzzle-book",
+   "name": "Crossword or logic puzzle book",
+   "price": [
+    10,
+    20
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "all",
+   "category": "puzzle-book",
+   "tags": [
+    "puzzles",
+    "commute"
+   ],
+   "effort": "low",
+   "keys": [
+    "puzzle book",
+    "crossword"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "game-store-gift-card",
+   "name": "Game store gift card",
+   "price": [
+    20,
+    60
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "all",
+   "category": "game-card",
+   "tags": [
+    "gaming"
+   ],
+   "effort": "low",
+   "keys": [
+    "game gift card"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "controller-charging-stand",
+   "name": "Controller charging stand",
+   "price": [
+    20,
+    40
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "teen+",
+   "category": "controller-stand",
+   "tags": [
+    "gaming",
+    "gadget",
+    "tech"
+   ],
+   "effort": "low",
+   "keys": [
+    "controller"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "escape-room-for-their-group",
+   "name": "Escape room for their group",
+   "price": [
+    30,
+    120
+   ],
+   "kind": "experience",
+   "personal": 2,
+   "ages": "teen+",
+   "category": "escape-room",
+   "tags": [
+    "puzzles",
+    "board-games"
+   ],
+   "effort": "low",
+   "keys": [
+    "escape room"
+   ],
+   "occasions": [],
+   "wildcard": true
+  },
+  {
+   "id": "movie-night-box-popcorn-kernels-seasonings-candy",
+   "name": "Movie night box (popcorn kernels, seasonings, candy)",
+   "price": [
+    20,
+    40
+   ],
+   "kind": "consumable",
+   "personal": 1,
+   "ages": "all",
+   "category": "movie-box",
+   "tags": [
+    "movies",
+    "tv",
+    "snacks",
+    "cozy"
+   ],
+   "effort": "low",
+   "keys": [
+    "popcorn",
+    "movie night box"
+   ],
+   "occasions": [],
+   "safe": true
+  },
+  {
+   "id": "movie-theater-gift-card",
+   "name": "Movie theater gift card",
+   "price": [
+    20,
+    50
+   ],
+   "kind": "experience",
+   "personal": 1,
+   "ages": "all",
+   "category": "movie-card",
+   "tags": [
+    "movies"
+   ],
+   "effort": "low",
+   "keys": [
+    "movie gift card",
+    "movie tickets"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "mini-projector",
+   "name": "Mini projector",
+   "price": [
+    60,
+    150
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "teen+",
+   "category": "projector",
+   "tags": [
+    "movies",
+    "tv",
+    "tech",
+    "gadget"
+   ],
+   "effort": "low",
+   "keys": [
+    "projector"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "phone-stand-and-charging-dock",
+   "name": "Phone stand and charging dock",
+   "price": [
+    15,
+    40
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "teen+",
+   "category": "charging-dock",
+   "tags": [
+    "tech",
+    "wfh",
+    "gadget",
+    "office"
+   ],
+   "effort": "low",
+   "keys": [
+    "charging dock",
+    "phone stand"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "desk-organizer-with-a-tiny-plant",
+   "name": "Desk organizer with a tiny plant",
+   "price": [
+    15,
+    30
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "all",
+   "category": "desk-organizer",
+   "tags": [
+    "office",
+    "work",
+    "wfh",
+    "organization",
+    "plants"
+   ],
+   "effort": "low",
+   "keys": [
+    "desk organizer"
+   ],
+   "occasions": [],
+   "safe": true
+  },
+  {
+   "id": "padded-laptop-sleeve",
+   "name": "Padded laptop sleeve",
+   "price": [
+    20,
+    40
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "teen+",
+   "category": "laptop-sleeve",
+   "tags": [
+    "tech",
+    "student",
+    "work",
+    "commute"
+   ],
+   "effort": "low",
+   "keys": [
+    "laptop sleeve"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "bluetooth-key-finder-tag",
+   "name": "Bluetooth key finder tag",
+   "price": [
+    20,
+    35
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "teen+",
+   "category": "tracker",
+   "tags": [
+    "tech",
+    "gadget",
+    "travel"
+   ],
+   "effort": "low",
+   "keys": [
+    "key finder",
+    "tracker"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "portable-power-bank",
+   "name": "Portable power bank",
+   "price": [
+    20,
+    45
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "teen+",
+   "category": "power-bank",
+   "tags": [
+    "tech",
+    "travel",
+    "commute",
+    "student",
+    "gadget"
+   ],
+   "effort": "low",
+   "keys": [
+    "power bank",
+    "charger"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "warm-light-desk-lamp",
+   "name": "Warm-light desk lamp",
+   "price": [
+    25,
+    60
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "all",
+   "category": "desk-lamp",
+   "tags": [
+    "wfh",
+    "office",
+    "reading",
+    "student"
+   ],
+   "effort": "low",
+   "keys": [
+    "desk lamp",
+    "lamp"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "scented-candle",
+   "name": "Scented candle",
+   "price": [
+    15,
+    35
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "teen+",
+   "category": "candle",
+   "tags": [
+    "self-care",
+    "cozy",
+    "home",
+    "decor"
+   ],
+   "effort": "low",
+   "keys": [
+    "candle"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "bath-soak-and-body-scrub-set",
+   "name": "Bath soak and body scrub set",
+   "price": [
+    15,
+    35
+   ],
+   "kind": "consumable",
+   "personal": 2,
+   "ages": "teen+",
+   "category": "bath",
+   "tags": [
+    "self-care",
+    "skincare",
+    "wellness",
+    "stress"
+   ],
+   "effort": "low",
+   "keys": [
+    "bath soak",
+    "body scrub"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "silk-sleep-mask-and-pillowcase",
+   "name": "Silk sleep mask and pillowcase",
+   "price": [
+    20,
+    50
+   ],
+   "kind": "thing",
+   "personal": 2,
+   "ages": "teen+",
+   "category": "sleep-silk",
+   "tags": [
+    "sleep",
+    "self-care",
+    "skincare"
+   ],
+   "effort": "low",
+   "keys": [
+    "sleep mask",
+    "pillowcase"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "weighted-blanket",
+   "name": "Weighted blanket",
+   "price": [
+    50,
+    120
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "teen+",
+   "category": "weighted-blanket",
+   "tags": [
+    "sleep",
+    "cozy",
+    "stress"
+   ],
+   "effort": "low",
+   "keys": [
+    "weighted blanket"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "aromatherapy-diffuser",
+   "name": "Aromatherapy diffuser",
+   "price": [
+    20,
+    45
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "teen+",
+   "category": "diffuser",
+   "tags": [
+    "self-care",
+    "wellness",
+    "home",
+    "stress"
+   ],
+   "effort": "low",
+   "keys": [
+    "diffuser"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "massage-or-spa-gift-certificate",
+   "name": "Massage or spa gift certificate",
+   "price": [
+    60,
+    150
+   ],
+   "kind": "experience",
+   "personal": 2,
+   "ages": "adult",
+   "category": "spa",
+   "tags": [
+    "self-care",
+    "wellness",
+    "stress"
+   ],
+   "effort": "low",
+   "keys": [
+    "massage",
+    "spa"
+   ],
+   "occasions": [],
+   "wildcard": true
+  },
+  {
+   "id": "hand-cream-trio",
+   "name": "Hand cream trio",
+   "price": [
+    12,
+    25
+   ],
+   "kind": "consumable",
+   "personal": 1,
+   "ages": "teen+",
+   "category": "hand-cream",
+   "tags": [
+    "self-care",
+    "skincare",
+    "cold-weather",
+    "gardening"
+   ],
+   "effort": "low",
+   "keys": [
+    "hand cream",
+    "lotion"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "doormat-with-a-funny-message",
+   "name": "Doormat with a funny message",
+   "price": [
+    20,
+    40
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "all",
+   "category": "doormat",
+   "tags": [
+    "new-home",
+    "humor",
+    "home"
+   ],
+   "effort": "low",
+   "keys": [
+    "doormat"
+   ],
+   "occasions": [
+    "housewarming"
+   ]
+  },
+  {
+   "id": "neighborhood-map-print",
+   "name": "Neighborhood map print",
+   "price": [
+    25,
+    60
+   ],
+   "kind": "thing",
+   "personal": 2,
+   "ages": "all",
+   "category": "map-print",
+   "tags": [
+    "new-home",
+    "travel",
+    "decor",
+    "sentimental"
+   ],
+   "effort": "low",
+   "keys": [
+    "map print"
+   ],
+   "occasions": [
+    "housewarming"
+   ]
+  },
+  {
+   "id": "housewarming-basket-dish-towels-pantry-staples",
+   "name": "Housewarming basket (dish towels, pantry staples)",
+   "price": [
+    25,
+    50
+   ],
+   "kind": "consumable",
+   "personal": 1,
+   "ages": "all",
+   "category": "house-basket",
+   "tags": [
+    "new-home",
+    "cooking",
+    "hosting"
+   ],
+   "effort": "low",
+   "keys": [
+    "dish towels"
+   ],
+   "occasions": [
+    "housewarming"
+   ]
+  },
+  {
+   "id": "cheese-board-and-knife-set",
+   "name": "Cheese board and knife set",
+   "price": [
+    25,
+    60
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "adult",
+   "category": "cheese-board",
+   "tags": [
+    "hosting",
+    "foodie",
+    "new-home"
+   ],
+   "effort": "low",
+   "keys": [
+    "cheese board"
+   ],
+   "occasions": [
+    "housewarming"
+   ]
+  },
+  {
+   "id": "initial-pendant-necklace",
+   "name": "Initial pendant necklace",
+   "price": [
+    25,
+    70
+   ],
+   "kind": "thing",
+   "personal": 3,
+   "ages": "teen+",
+   "category": "necklace",
+   "tags": [
+    "jewelry",
+    "fashion",
+    "sentimental"
+   ],
+   "effort": "low",
+   "keys": [
+    "necklace",
+    "pendant"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "hoodie-from-their-favorite-team-or-place",
+   "name": "Hoodie from their favorite team or place",
+   "price": [
+    35,
+    70
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "all",
+   "category": "hoodie",
+   "tags": [
+    "fashion",
+    "sports-fan",
+    "cozy"
+   ],
+   "effort": "low",
+   "keys": [
+    "hoodie",
+    "sweatshirt"
+   ],
+   "occasions": [],
+   "sized": true
+  },
+  {
+   "id": "silk-scarf",
+   "name": "Silk scarf",
+   "price": [
+    25,
+    60
+   ],
+   "kind": "thing",
+   "personal": 2,
+   "ages": "teen+",
+   "category": "scarf",
+   "tags": [
+    "fashion",
+    "warmth"
+   ],
+   "effort": "low",
+   "keys": [
+    "scarf"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "tickets-to-a-game",
+   "name": "Tickets to a game",
+   "price": [
+    40,
+    150
+   ],
+   "kind": "experience",
+   "personal": 2,
+   "ages": "all",
+   "category": "game-tickets",
+   "tags": [
+    "sports-fan"
+   ],
+   "effort": "low",
+   "keys": [
+    "game tickets"
+   ],
+   "occasions": [],
+   "wildcard": true
+  },
+  {
+   "id": "framed-team-memorabilia",
+   "name": "Framed team memorabilia",
+   "price": [
+    30,
+    80
+   ],
+   "kind": "thing",
+   "personal": 2,
+   "ages": "all",
+   "category": "memorabilia",
+   "tags": [
+    "sports-fan",
+    "decor"
+   ],
+   "effort": "low",
+   "keys": [
+    "memorabilia"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "personalized-golf-balls",
+   "name": "Personalized golf balls",
+   "price": [
+    20,
+    45
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "adult",
+   "category": "golf-balls",
+   "tags": [
+    "golf"
+   ],
+   "effort": "low",
+   "keys": [
+    "golf balls"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "round-of-golf-or-a-driving-range-session",
+   "name": "Round of golf or a driving range session",
+   "price": [
+    30,
+    100
+   ],
+   "kind": "experience",
+   "personal": 1,
+   "ages": "teen+",
+   "category": "golf-round",
+   "tags": [
+    "golf"
+   ],
+   "effort": "low",
+   "keys": [
+    "round of golf",
+    "driving range"
+   ],
+   "occasions": [],
+   "wildcard": true
+  },
+  {
+   "id": "fishing-tackle-box-starter-set",
+   "name": "Fishing tackle box starter set",
+   "price": [
+    25,
+    60
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "teen+",
+   "category": "tackle",
+   "tags": [
+    "fishing",
+    "outdoors"
+   ],
+   "effort": "low",
+   "keys": [
+    "tackle box",
+    "tackle"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "compact-home-tool-kit",
+   "name": "Compact home tool kit",
+   "price": [
+    25,
+    60
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "adult",
+   "category": "tool-kit",
+   "tags": [
+    "diy-tools",
+    "new-home",
+    "home"
+   ],
+   "effort": "low",
+   "keys": [
+    "tool kit",
+    "toolkit"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "car-emergency-kit",
+   "name": "Car emergency kit",
+   "price": [
+    40,
+    90
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "adult",
+   "category": "car-kit",
+   "tags": [
+    "cars",
+    "commute"
+   ],
+   "effort": "low",
+   "keys": [
+    "car kit",
+    "jump starter"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "car-detailing-kit",
+   "name": "Car detailing kit",
+   "price": [
+    25,
+    50
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "adult",
+   "category": "car-detail",
+   "tags": [
+    "cars"
+   ],
+   "effort": "low",
+   "keys": [
+    "detailing kit"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "star-map-print-of-a-meaningful-night",
+   "name": "Star map print of a meaningful night",
+   "price": [
+    30,
+    70
+   ],
+   "kind": "thing",
+   "personal": 3,
+   "ages": "all",
+   "category": "star-map",
+   "tags": [
+    "space",
+    "sentimental",
+    "decor"
+   ],
+   "effort": "low",
+   "keys": [
+    "star map"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "planetarium-or-science-museum-tickets",
+   "name": "Planetarium or science museum tickets",
+   "price": [
+    20,
+    60
+   ],
+   "kind": "experience",
+   "personal": 1,
+   "ages": "all",
+   "category": "museum",
+   "tags": [
+    "science",
+    "space",
+    "history",
+    "kids",
+    "family",
+    "learning"
+   ],
+   "effort": "low",
+   "keys": [
+    "planetarium",
+    "museum tickets"
+   ],
+   "occasions": [],
+   "wildcard": true
+  },
+  {
+   "id": "beginner-telescope",
+   "name": "Beginner telescope",
+   "price": [
+    80,
+    200
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "teen+",
+   "category": "telescope",
+   "tags": [
+    "space",
+    "science",
+    "gadget"
+   ],
+   "effort": "low",
+   "keys": [
+    "telescope"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "online-workshop-in-something-they-re-curious-abo",
+   "name": "Online workshop in something they're curious about",
+   "price": [
+    30,
+    100
+   ],
+   "kind": "experience",
+   "personal": 1,
+   "ages": "teen+",
+   "category": "online-class",
+   "tags": [
+    "learning",
+    "languages",
+    "student",
+    "retirement"
+   ],
+   "effort": "low",
+   "keys": [
+    "online class",
+    "workshop"
+   ],
+   "occasions": [],
+   "wildcard": true
+  },
+  {
+   "id": "language-phrasebook-and-flashcards",
+   "name": "Language phrasebook and flashcards",
+   "price": [
+    15,
+    30
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "teen+",
+   "category": "language",
+   "tags": [
+    "languages",
+    "travel",
+    "learning"
+   ],
+   "effort": "low",
+   "keys": [
+    "phrasebook",
+    "flashcards"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "museum-membership",
+   "name": "Museum membership",
+   "price": [
+    50,
+    120
+   ],
+   "kind": "experience",
+   "personal": 2,
+   "ages": "all",
+   "category": "museum-member",
+   "tags": [
+    "history",
+    "learning",
+    "art",
+    "science",
+    "retirement"
+   ],
+   "effort": "low",
+   "keys": [
+    "museum membership"
+   ],
+   "occasions": [],
+   "wildcard": true
+  },
+  {
+   "id": "packing-cubes-set",
+   "name": "Packing cubes set",
+   "price": [
+    20,
+    40
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "teen+",
+   "category": "packing-cubes",
+   "tags": [
+    "travel",
+    "organization"
+   ],
+   "effort": "low",
+   "keys": [
+    "packing cubes"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "scratch-off-world-map",
+   "name": "Scratch-off world map",
+   "price": [
+    20,
+    40
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "teen+",
+   "category": "scratch-map",
+   "tags": [
+    "travel",
+    "decor"
+   ],
+   "effort": "low",
+   "keys": [
+    "scratch map"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "personalized-passport-holder",
+   "name": "Personalized passport holder",
+   "price": [
+    15,
+    35
+   ],
+   "kind": "thing",
+   "personal": 2,
+   "ages": "teen+",
+   "category": "passport-holder",
+   "tags": [
+    "travel",
+    "sentimental"
+   ],
+   "effort": "low",
+   "keys": [
+    "passport holder"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "study-snack-care-package",
+   "name": "Study-snack care package",
+   "price": [
+    20,
+    40
+   ],
+   "kind": "consumable",
+   "personal": 1,
+   "ages": "teen+",
+   "category": "care-package",
+   "tags": [
+    "student",
+    "snacks"
+   ],
+   "effort": "low",
+   "keys": [
+    "care package"
+   ],
+   "occasions": [
+    "graduation"
+   ]
+  },
+  {
+   "id": "building-bricks-set",
+   "name": "Building bricks set",
+   "price": [
+    20,
+    60
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "kid",
+   "category": "bricks",
+   "tags": [
+    "kids",
+    "crafts",
+    "science"
+   ],
+   "effort": "low",
+   "keys": [
+    "building bricks",
+    "bricks"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "kids-science-experiment-kit",
+   "name": "Kids' science experiment kit",
+   "price": [
+    20,
+    40
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "kid",
+   "category": "science-kit",
+   "tags": [
+    "kids",
+    "science",
+    "learning"
+   ],
+   "effort": "low",
+   "keys": [
+    "science kit"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "chapter-book-or-picture-book",
+   "name": "Chapter book or picture book",
+   "price": [
+    10,
+    20
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "kid",
+   "category": "kid-book",
+   "tags": [
+    "kids",
+    "reading"
+   ],
+   "effort": "low",
+   "keys": [
+    "picture book",
+    "chapter book"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "kids-art-supply-caddy",
+   "name": "Kids' art supply caddy",
+   "price": [
+    20,
+    40
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "kid",
+   "category": "kid-art",
+   "tags": [
+    "kids",
+    "art",
+    "crafts"
+   ],
+   "effort": "low",
+   "keys": [
+    "art supplies"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "outdoor-play-bundle-bubbles-sidewalk-chalk-a-bal",
+   "name": "Outdoor play bundle (bubbles, sidewalk chalk, a ball)",
+   "price": [
+    15,
+    30
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "kid",
+   "category": "kid-outdoor",
+   "tags": [
+    "kids",
+    "outdoors"
+   ],
+   "effort": "low",
+   "keys": [
+    "sidewalk chalk",
+    "bubbles"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "plush-animal",
+   "name": "Plush animal",
+   "price": [
+    15,
+    30
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "kid",
+   "category": "plush",
+   "tags": [
+    "kids",
+    "cozy"
+   ],
+   "effort": "low",
+   "keys": [
+    "plush",
+    "stuffed animal"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "soft-board-books-for-the-baby",
+   "name": "Soft board books for the baby",
+   "price": [
+    15,
+    30
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "all",
+   "category": "baby-books",
+   "tags": [
+    "new-baby",
+    "reading"
+   ],
+   "effort": "low",
+   "keys": [
+    "board books"
+   ],
+   "occasions": [
+    "baby shower",
+    "new baby"
+   ]
+  },
+  {
+   "id": "freezer-meals-or-a-meal-delivery-drop-off",
+   "name": "Freezer meals or a meal-delivery drop-off",
+   "price": [
+    40,
+    100
+   ],
+   "kind": "consumable",
+   "personal": 2,
+   "ages": "all",
+   "category": "meals",
+   "tags": [
+    "new-baby",
+    "cooking",
+    "wellness"
+   ],
+   "effort": "low",
+   "keys": [
+    "meal delivery",
+    "freezer meals"
+   ],
+   "occasions": [
+    "new baby",
+    "get well",
+    "sympathy"
+   ]
+  },
+  {
+   "id": "baby-outfit-one-size-up",
+   "name": "Baby outfit one size up",
+   "price": [
+    15,
+    35
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "all",
+   "category": "baby-outfit",
+   "tags": [
+    "new-baby"
+   ],
+   "effort": "low",
+   "keys": [
+    "baby outfit",
+    "onesie"
+   ],
+   "occasions": [
+    "baby shower",
+    "new baby"
+   ],
+   "sized": true
+  },
+  {
+   "id": "day-trip-with-tickets-train-museum-lunch",
+   "name": "Day trip with tickets (train, museum, lunch)",
+   "price": [
+    50,
+    150
+   ],
+   "kind": "experience",
+   "personal": 2,
+   "ages": "all",
+   "category": "day-trip",
+   "tags": [
+    "retirement",
+    "travel",
+    "history"
+   ],
+   "effort": "low",
+   "keys": [
+    "day trip"
+   ],
+   "occasions": [],
+   "wildcard": true
+  },
+  {
+   "id": "desk-snack-box",
+   "name": "Desk snack box",
+   "price": [
+    15,
+    30
+   ],
+   "kind": "consumable",
+   "personal": 1,
+   "ages": "all",
+   "category": "desk-snacks",
+   "tags": [
+    "office",
+    "snacks",
+    "work"
+   ],
+   "effort": "low",
+   "keys": [
+    "snack box",
+    "desk snacks"
+   ],
+   "occasions": [],
+   "safe": true
+  },
+  {
+   "id": "coffee-shop-gift-card",
+   "name": "Coffee shop gift card",
+   "price": [
+    10,
+    20
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "all",
+   "category": "coffee-card",
+   "tags": [
+    "coffee",
+    "office",
+    "tea"
+   ],
+   "effort": "low",
+   "keys": [
+    "coffee gift card",
+    "coffee card"
+   ],
+   "occasions": [],
+   "safe": true
+  },
+  {
+   "id": "tickets-to-a-local-play-or-musical",
+   "name": "Tickets to a local play or musical",
+   "price": [
+    40,
+    150
+   ],
+   "kind": "experience",
+   "personal": 2,
+   "ages": "all",
+   "category": "theater",
+   "tags": [
+    "theater",
+    "music",
+    "concerts"
+   ],
+   "effort": "low",
+   "keys": [
+    "play tickets",
+    "musical tickets"
+   ],
+   "occasions": [],
+   "wildcard": true
+  },
+  {
+   "id": "anti-fog-swim-goggles-and-quick-dry-towel",
+   "name": "Anti-fog swim goggles and a quick-dry towel",
+   "price": [
+    20,
+    40
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "teen+",
+   "category": "swim",
+   "tags": [
+    "swimming",
+    "fitness",
+    "beach",
+    "travel"
+   ],
+   "effort": "low",
+   "keys": [
+    "goggles",
+    "quick-dry towel"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "reusable-kitchen-kit",
+   "name": "Reusable kitchen kit (beeswax wraps, produce bags)",
+   "price": [
+    20,
+    40
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "all",
+   "category": "eco-kitchen",
+   "tags": [
+    "sustainability",
+    "cooking",
+    "new-home"
+   ],
+   "effort": "low",
+   "keys": [
+    "beeswax wraps",
+    "produce bags"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "bandana-for-their-dog",
+   "name": "Bandana for their dog",
+   "price": [
+    8,
+    18
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "all",
+   "category": "dog-bandana",
+   "tags": [
+    "dog",
+    "pets",
+    "humor"
+   ],
+   "effort": "low",
+   "keys": [
+    "bandana"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "leash-clip-waste-bag-holder",
+   "name": "Leash-clip waste bag holder",
+   "price": [
+    8,
+    15
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "all",
+   "category": "dog-bag",
+   "tags": [
+    "dog",
+    "pets"
+   ],
+   "effort": "low",
+   "keys": [
+    "bag holder"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "glass-cold-brew-tumbler-with-a-straw",
+   "name": "Glass cold brew tumbler with a straw",
+   "price": [
+    12,
+    20
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "all",
+   "category": "tumbler",
+   "tags": [
+    "coffee",
+    "hot-weather",
+    "office"
+   ],
+   "effort": "low",
+   "keys": [
+    "tumbler",
+    "glass cup"
+   ],
+   "occasions": [],
+   "safe": true
+  },
+  {
+   "id": "chocolate-bar-trio-from-a-small-maker",
+   "name": "Chocolate bar trio from a small maker",
+   "price": [
+    8,
+    15
+   ],
+   "kind": "consumable",
+   "personal": 1,
+   "ages": "all",
+   "category": "choc-bars",
+   "tags": [
+    "chocolate",
+    "sweets",
+    "office"
+   ],
+   "effort": "low",
+   "keys": [
+    "chocolate bar"
+   ],
+   "occasions": [],
+   "safe": true
+  },
+  {
+   "id": "fun-patterned-socks",
+   "name": "Fun patterned socks",
+   "price": [
+    10,
+    18
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "all",
+   "category": "fun-socks",
+   "tags": [
+    "humor",
+    "fashion",
+    "cozy"
+   ],
+   "effort": "low",
+   "keys": [
+    "socks"
+   ],
+   "occasions": [],
+   "safe": true
+  },
+  {
+   "id": "mini-desk-puzzle-or-brain-teaser",
+   "name": "Mini desk puzzle or brain teaser",
+   "price": [
+    8,
+    15
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "all",
+   "category": "desk-puzzle",
+   "tags": [
+    "puzzles",
+    "office",
+    "humor"
+   ],
+   "effort": "low",
+   "keys": [
+    "brain teaser"
+   ],
+   "occasions": [],
+   "safe": true
+  },
+  {
+   "id": "handwritten-letter-of-reasons",
+   "name": "Handwritten letter of reasons you're great",
+   "price": [
+    0,
+    5
+   ],
+   "kind": "diy",
+   "personal": 3,
+   "ages": "all",
+   "category": "diy-letter",
+   "tags": [
+    "sentimental",
+    "family",
+    "writing",
+    "retirement"
+   ],
+   "effort": "low",
+   "keys": [
+    "letter"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "custom-playlist-with-a-note-for-each-song",
+   "name": "Custom playlist with a note for each song",
+   "price": [
+    0,
+    0
+   ],
+   "kind": "diy",
+   "personal": 2,
+   "ages": "all",
+   "category": "diy-playlist",
+   "tags": [
+    "music",
+    "jazz",
+    "sentimental",
+    "concerts"
+   ],
+   "effort": "low",
+   "keys": [
+    "playlist"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "coupon-book-of-favors-walks-dinners-chores",
+   "name": "Coupon book of favors (walks, dinners, chores)",
+   "price": [
+    0,
+    5
+   ],
+   "kind": "diy",
+   "personal": 2,
+   "ages": "all",
+   "category": "diy-coupons",
+   "tags": [
+    "dog",
+    "pets",
+    "cooking",
+    "family",
+    "humor"
+   ],
+   "effort": "low",
+   "keys": [
+    "coupon book"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "cook-their-favorite-meal-at-home",
+   "name": "Cook their favorite meal at home",
+   "price": [
+    10,
+    30
+   ],
+   "kind": "diy",
+   "personal": 2,
+   "ages": "all",
+   "category": "diy-meal",
+   "tags": [
+    "cooking",
+    "foodie",
+    "grilling",
+    "family"
+   ],
+   "effort": "medium",
+   "keys": [
+    "dinner",
+    "meal"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "homemade-baked-goods-in-a-tin",
+   "name": "Homemade baked goods in a tin",
+   "price": [
+    5,
+    15
+   ],
+   "kind": "diy",
+   "personal": 1,
+   "ages": "all",
+   "category": "diy-bake",
+   "tags": [
+    "baking",
+    "sweets",
+    "chocolate",
+    "office"
+   ],
+   "effort": "medium",
+   "keys": [
+    "cookies",
+    "baked goods"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "homemade-spice-rub-in-a-labeled-jar",
+   "name": "Homemade spice rub in a labeled jar",
+   "price": [
+    5,
+    15
+   ],
+   "kind": "diy",
+   "personal": 1,
+   "ages": "all",
+   "category": "diy-rub",
+   "tags": [
+    "grilling",
+    "cooking",
+    "spicy"
+   ],
+   "effort": "low",
+   "keys": [
+    "spice rub"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "homemade-hot-cocoa-jar-with-marshmallows",
+   "name": "Homemade hot cocoa jar with marshmallows",
+   "price": [
+    5,
+    12
+   ],
+   "kind": "diy",
+   "personal": 1,
+   "ages": "all",
+   "category": "diy-cocoa",
+   "tags": [
+    "warmth",
+    "chocolate",
+    "cozy",
+    "sweets",
+    "cold-weather"
+   ],
+   "effort": "low",
+   "keys": [
+    "cocoa"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "a-cutting-from-your-own-plant-rooted-in-a-jar",
+   "name": "A cutting from your own plant, rooted in a jar",
+   "price": [
+    0,
+    5
+   ],
+   "kind": "diy",
+   "personal": 1,
+   "ages": "all",
+   "category": "diy-cutting",
+   "tags": [
+    "plants",
+    "gardening"
+   ],
+   "effort": "low",
+   "keys": [
+    "cutting"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "printed-photo-collage-in-a-thrifted-frame",
+   "name": "Printed photo collage in a thrifted frame",
+   "price": [
+    5,
+    15
+   ],
+   "kind": "diy",
+   "personal": 3,
+   "ages": "all",
+   "category": "diy-collage",
+   "tags": [
+    "sentimental",
+    "family",
+    "photography",
+    "retirement"
+   ],
+   "effort": "medium",
+   "keys": [
+    "collage"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "plan-a-free-day-out-trail-picnic-the-good-park",
+   "name": "Plan a free day out (trail, picnic, the good park)",
+   "price": [
+    0,
+    10
+   ],
+   "kind": "diy",
+   "personal": 2,
+   "ages": "all",
+   "category": "diy-dayout",
+   "tags": [
+    "hiking",
+    "outdoors",
+    "picnic",
+    "nature",
+    "climbing"
+   ],
+   "effort": "medium",
+   "keys": [
+    "day out"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "video-messages-from-friends-and-family",
+   "name": "Video messages from friends and family",
+   "price": [
+    0,
+    0
+   ],
+   "kind": "diy",
+   "personal": 3,
+   "ages": "all",
+   "category": "diy-video",
+   "tags": [
+    "sentimental",
+    "family",
+    "retirement"
+   ],
+   "effort": "medium",
+   "keys": [
+    "video"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "hand-drawn-card-or-doodle-portrait",
+   "name": "Hand-drawn card or doodle portrait",
+   "price": [
+    0,
+    5
+   ],
+   "kind": "diy",
+   "personal": 2,
+   "ages": "all",
+   "category": "diy-drawing",
+   "tags": [
+    "art",
+    "pets",
+    "humor",
+    "dog",
+    "cat"
+   ],
+   "effort": "medium",
+   "keys": [
+    "drawing"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "a-skill-swap-teach-them-something-or-ask-them-to",
+   "name": "A skill swap: teach them something, or ask them to teach you",
+   "price": [
+    0,
+    0
+   ],
+   "kind": "diy",
+   "personal": 2,
+   "ages": "all",
+   "category": "diy-skill",
+   "tags": [
+    "learning",
+    "guitar",
+    "climbing",
+    "cooking",
+    "crafts",
+    "retirement",
+    "grilling"
+   ],
+   "effort": "low",
+   "keys": [
+    "lesson"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "homemade-dog-treats",
+   "name": "Homemade dog treats",
+   "price": [
+    5,
+    10
+   ],
+   "kind": "diy",
+   "personal": 1,
+   "ages": "all",
+   "category": "diy-dogtreats",
+   "tags": [
+    "dog",
+    "pets",
+    "baking"
+   ],
+   "effort": "medium",
+   "keys": [
+    "dog treats"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "hand-knit-or-crocheted-scarf-if-you-knit",
+   "name": "Hand-knit or crocheted scarf (if you knit)",
+   "price": [
+    10,
+    25
+   ],
+   "kind": "diy",
+   "personal": 3,
+   "ages": "all",
+   "category": "diy-knit",
+   "tags": [
+    "knitting",
+    "warmth",
+    "cozy",
+    "cold-weather"
+   ],
+   "effort": "high",
+   "keys": [
+    "scarf"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "your-favorite-book-with-your-notes-in-the-margin",
+   "name": "Your favorite book with your notes in the margins",
+   "price": [
+    5,
+    15
+   ],
+   "kind": "diy",
+   "personal": 3,
+   "ages": "all",
+   "category": "diy-annotated",
+   "tags": [
+    "reading",
+    "sentimental"
+   ],
+   "effort": "medium",
+   "keys": [
+    "book"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "family-recipe-written-out-on-a-card",
+   "name": "Family recipe written out on a card",
+   "price": [
+    0,
+    5
+   ],
+   "kind": "diy",
+   "personal": 2,
+   "ages": "all",
+   "category": "diy-recipe",
+   "tags": [
+    "cooking",
+    "baking",
+    "family",
+    "sentimental"
+   ],
+   "effort": "low",
+   "keys": [
+    "recipe"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "memory-jar-of-notes-from-people-who-love-them",
+   "name": "Memory jar of notes from people who love them",
+   "price": [
+    0,
+    5
+   ],
+   "kind": "diy",
+   "personal": 3,
+   "ages": "all",
+   "category": "diy-jar",
+   "tags": [
+    "sentimental",
+    "family",
+    "retirement"
+   ],
+   "effort": "medium",
+   "keys": [
+    "memory jar"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "an-iou-for-a-climbing-session-together-you-bring",
+   "name": "An IOU for a climbing session together (you bring the snacks)",
+   "price": [
+    0,
+    10
+   ],
+   "kind": "diy",
+   "personal": 2,
+   "ages": "teen+",
+   "category": "diy-climb",
+   "tags": [
+    "climbing",
+    "fitness"
+   ],
+   "effort": "low",
+   "keys": [
+    "climbing session"
+   ],
+   "occasions": []
+  }
+ ]
+}

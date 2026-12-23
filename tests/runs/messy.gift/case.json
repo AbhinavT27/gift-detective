@@ -1,0 +1,360 @@
+{
+ "version": 1,
+ "today": "2026-12-22",
+ "input_text": "gf bday next fri!! budget like 50-75 bucks. she's obsessed w/ her cat, reads fantasy nonstop, hates coffee lol. she mentioned wanting a new book light. we've been together 2 yrs",
+ "form": false,
+ "who": {
+  "relationship": "partner",
+  "closeness": 4,
+  "group": "partner",
+  "phrase": "gf",
+  "name": null,
+  "pronoun": "she",
+  "age": null,
+  "age_phrase": null,
+  "label": "your gf"
+ },
+ "occasion": {
+  "name": "birthday",
+  "phrase": "bday",
+  "serious": false,
+  "milestone": null
+ },
+ "budget": {
+  "min": 50,
+  "max": 75,
+  "phrase": "50-75 bucks",
+  "assumed": false,
+  "currency": "$"
+ },
+ "date": {
+  "phrase": "next fri",
+  "date": "2027-01-01",
+  "days_until": 10,
+  "rush": false
+ },
+ "clues": [
+  {
+   "phrase": "cat",
+   "field": "like",
+   "tags": [
+    "cat",
+    "pets"
+   ],
+   "label": "cat"
+  },
+  {
+   "phrase": "reads",
+   "field": "like",
+   "tags": [
+    "reading"
+   ],
+   "label": "reads"
+  },
+  {
+   "phrase": "coffee",
+   "field": "dislike",
+   "tags": [
+    "coffee"
+   ],
+   "label": "coffee"
+  },
+  {
+   "phrase": "book",
+   "field": "like",
+   "tags": [
+    "reading"
+   ],
+   "label": "reads"
+  }
+ ],
+ "context": [
+  "gf",
+  "bday"
+ ],
+ "dislikes": [
+  {
+   "phrase": "hates coffee lol",
+   "words": [
+    "coffee"
+   ]
+  }
+ ],
+ "already_has": [],
+ "wants": [
+  {
+   "phrase": "she mentioned wanting a new book light",
+   "object": "new book light"
+  }
+ ],
+ "flags": {
+  "has_everything": false,
+  "minimalist": false,
+  "no_alcohol": false,
+  "vegan": false,
+  "snooping_request": false,
+  "kid": false,
+  "serious": false,
+  "budget_assumed": false
+ },
+ "kid_skipped": [],
+ "case_notes": [
+  {
+   "label": "cat",
+   "phrase": "cat",
+   "field": "like"
+  },
+  {
+   "label": "reads",
+   "phrase": "reads",
+   "field": "like"
+  }
+ ],
+ "lineup": [
+  {
+   "rank": 1,
+   "id": "rechargeable-clip-on-book-light",
+   "name": "Rechargeable clip-on book light",
+   "price": [
+    12,
+    25
+   ],
+   "price_band": "$12-25",
+   "kind": "thing",
+   "effort": "low",
+   "personal": 1,
+   "sized": false,
+   "clues": [
+    "she mentioned wanting a new book light",
+    "book"
+   ],
+   "fit": "in budget",
+   "score": 23.9,
+   "wanted": true,
+   "category": "book-light"
+  },
+  {
+   "rank": 2,
+   "id": "socks-printed-with-their-pet-s-face",
+   "name": "Socks printed with their pet's face",
+   "price": [
+    15,
+    30
+   ],
+   "price_band": "$15-30",
+   "kind": "thing",
+   "effort": "low",
+   "personal": 2,
+   "sized": false,
+   "clues": [
+    "cat"
+   ],
+   "fit": "in budget",
+   "score": 4.9,
+   "wanted": false,
+   "category": "pet-socks"
+  },
+  {
+   "rank": 3,
+   "id": "personal-library-embosser",
+   "name": "Personal library embosser",
+   "price": [
+    25,
+    50
+   ],
+   "price_band": "$25-50",
+   "kind": "thing",
+   "effort": "low",
+   "personal": 2,
+   "sized": false,
+   "clues": [
+    "reads"
+   ],
+   "fit": "in budget",
+   "score": 5.3,
+   "wanted": false,
+   "category": "embosser"
+  },
+  {
+   "rank": 4,
+   "id": "book-subscription-3-months",
+   "name": "Book subscription (3 months)",
+   "price": [
+    45,
+    90
+   ],
+   "price_band": "$45-90",
+   "kind": "thing",
+   "effort": "low",
+   "personal": 2,
+   "sized": false,
+   "clues": [
+    "book"
+   ],
+   "fit": "low end fits",
+   "score": 5.3,
+   "wanted": false,
+   "category": "book-sub"
+  },
+  {
+   "rank": 5,
+   "id": "cat-window-perch",
+   "name": "Cat window perch",
+   "price": [
+    25,
+    50
+   ],
+   "price_band": "$25-50",
+   "kind": "thing",
+   "effort": "low",
+   "personal": 1,
+   "sized": false,
+   "clues": [
+    "cat"
+   ],
+   "fit": "in budget",
+   "score": 4.5,
+   "wanted": false,
+   "category": "cat-perch"
+  }
+ ],
+ "wildcard": {
+  "rank": null,
+  "id": "next-book-by-an-author-they-love",
+  "name": "Next book by an author they love",
+  "price": [
+   15,
+   30
+  ],
+  "price_band": "$15-30",
+  "kind": "thing",
+  "effort": "low",
+  "personal": 1,
+  "sized": false,
+  "clues": [
+   "book"
+  ],
+  "fit": "in budget",
+  "score": 4.9,
+  "wanted": false,
+  "category": "book"
+ },
+ "diy": {
+  "rank": null,
+  "id": "your-favorite-book-with-your-notes-in-the-margin",
+  "name": "Your favorite book with your notes in the margins",
+  "price": [
+   5,
+   15
+  ],
+  "price_band": "$5-15",
+  "kind": "diy",
+  "effort": "medium",
+  "personal": 3,
+  "sized": false,
+  "clues": [
+   "book"
+  ],
+  "fit": "in budget",
+  "score": 5.4,
+  "wanted": false,
+  "category": "diy-annotated"
+ },
+ "excluded": [
+  {
+   "name": "Insulated travel mug",
+   "reason": "dislike: 'coffee'"
+  },
+  {
+   "name": "Pour-over coffee starter set",
+   "reason": "dislike: 'coffee'"
+  },
+  {
+   "name": "Small-batch coffee bean sampler",
+   "reason": "dislike: 'coffee'"
+  },
+  {
+   "name": "Cold brew pitcher",
+   "reason": "dislike: 'coffee'"
+  },
+  {
+   "name": "Coffee subscription (3 months)",
+   "reason": "dislike: 'coffee'"
+  },
+  {
+   "name": "Handheld milk frother",
+   "reason": "dislike: 'coffee'"
+  },
+  {
+   "name": "Custom mug printed with an inside joke",
+   "reason": "dislike: 'coffee'"
+  },
+  {
+   "name": "Coffee shop gift card",
+   "reason": "dislike: 'coffee'"
+  },
+  {
+   "name": "Glass cold brew tumbler with a straw",
+   "reason": "dislike: 'coffee'"
+  }
+ ],
+ "card": {
+  "tone": "Personal, can be romantic. Specific beats grand.",
+  "versions": [
+   "sweet",
+   "funny"
+  ],
+  "hooks": [
+   "cat",
+   "reads"
+  ],
+  "max_words": 60,
+  "banned": [
+   "another trip around the sun",
+   "hope your day is as special as you are",
+   "as special as you are",
+   "here's to many more",
+   "age is just a number",
+   "not getting older",
+   "getting better with age",
+   "over the hill",
+   "words can't express",
+   "words cannot express",
+   "from the bottom of my heart",
+   "live laugh love",
+   "all your wishes come true",
+   "special day for a special person",
+   "you deserve the world",
+   "you deserve it all",
+   "the best is yet to come",
+   "enjoy your special day",
+   "have a blessed day",
+   "hbd",
+   "wishing you all the best",
+   "thinking of you at this time",
+   "it's the thought that counts",
+   "treat yourself",
+   "you're one in a million"
+  ],
+  "name": null,
+  "pronoun": "she"
+ },
+ "before_you_buy": [
+  "Check current prices before you buy: these are rough bands, not live prices.",
+  "You have 10 days: order within about 3 days to leave room for shipping.",
+  "Custom or engraved items take extra days to make: check the turnaround before you order.",
+  "Some bands run past the budget: aim for the low end."
+ ],
+ "questions": [],
+ "allowed_prices": [
+  5,
+  12,
+  15,
+  25,
+  30,
+  45,
+  50,
+  75,
+  90
+ ]
+}

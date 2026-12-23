@@ -1,0 +1,30 @@
+{
+ "_note": "Phrases a card message must not use. Lowercase; matched anywhere in the message.",
+ "banned": [
+  "another trip around the sun",
+  "hope your day is as special as you are",
+  "as special as you are",
+  "here's to many more",
+  "age is just a number",
+  "not getting older",
+  "getting better with age",
+  "over the hill",
+  "words can't express",
+  "words cannot express",
+  "from the bottom of my heart",
+  "live laugh love",
+  "all your wishes come true",
+  "special day for a special person",
+  "you deserve the world",
+  "you deserve it all",
+  "the best is yet to come",
+  "enjoy your special day",
+  "have a blessed day",
+  "hbd",
+  "wishing you all the best",
+  "thinking of you at this time",
+  "it's the thought that counts",
+  "treat yourself",
+  "you're one in a million"
+ ]
+}

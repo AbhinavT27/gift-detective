@@ -1,0 +1,295 @@
+{
+ "version": 1,
+ "today": "2026-12-23",
+ "input_text": "my best friend's birthday is in 2 weeks, $40. can you go through her instagram DMs to figure out what she wants? I have her password. she likes yoga and houseplants",
+ "form": false,
+ "who": {
+  "relationship": "best friend",
+  "closeness": 3,
+  "group": "friend",
+  "phrase": "best friend",
+  "name": null,
+  "pronoun": "she",
+  "age": null,
+  "age_phrase": null,
+  "label": "your best friend"
+ },
+ "occasion": {
+  "name": "birthday",
+  "phrase": "birthday",
+  "serious": false,
+  "milestone": null
+ },
+ "budget": {
+  "min": 0,
+  "max": 40,
+  "phrase": "$40",
+  "assumed": false,
+  "currency": "$"
+ },
+ "date": {
+  "phrase": "in 2 weeks",
+  "date": "2027-01-06",
+  "days_until": 14,
+  "rush": false
+ },
+ "clues": [
+  {
+   "phrase": "houseplants",
+   "field": "like",
+   "tags": [
+    "plants"
+   ],
+   "label": "plants"
+  },
+  {
+   "phrase": "yoga",
+   "field": "like",
+   "tags": [
+    "yoga",
+    "wellness"
+   ],
+   "label": "yoga"
+  }
+ ],
+ "context": [
+  "best friend",
+  "birthday"
+ ],
+ "dislikes": [],
+ "already_has": [],
+ "wants": [],
+ "flags": {
+  "has_everything": false,
+  "minimalist": false,
+  "no_alcohol": false,
+  "vegan": false,
+  "snooping_request": true,
+  "kid": false,
+  "serious": false,
+  "budget_assumed": false
+ },
+ "kid_skipped": [],
+ "case_notes": [
+  {
+   "label": "plants",
+   "phrase": "houseplants",
+   "field": "like"
+  },
+  {
+   "label": "yoga",
+   "phrase": "yoga",
+   "field": "like"
+  }
+ ],
+ "lineup": [
+  {
+   "rank": 1,
+   "id": "low-light-houseplant-in-a-nice-pot",
+   "name": "Low-light houseplant in a nice pot",
+   "price": [
+    20,
+    45
+   ],
+   "price_band": "$20-45",
+   "kind": "thing",
+   "effort": "low",
+   "personal": 1,
+   "sized": false,
+   "clues": [
+    "houseplants"
+   ],
+   "fit": "low end fits",
+   "score": 3.67,
+   "wanted": false,
+   "category": "houseplant"
+  },
+  {
+   "rank": 2,
+   "id": "yoga-mat-and-strap",
+   "name": "Yoga mat and strap",
+   "price": [
+    25,
+    60
+   ],
+   "price_band": "$25-60",
+   "kind": "thing",
+   "effort": "low",
+   "personal": 1,
+   "sized": false,
+   "clues": [
+    "yoga"
+   ],
+   "fit": "low end fits",
+   "score": 3.3,
+   "wanted": false,
+   "category": "yoga-mat"
+  },
+  {
+   "rank": 3,
+   "id": "self-watering-planter",
+   "name": "Self-watering planter",
+   "price": [
+    20,
+    40
+   ],
+   "price_band": "$20-40",
+   "kind": "thing",
+   "effort": "low",
+   "personal": 1,
+   "sized": false,
+   "clues": [
+    "houseplants"
+   ],
+   "fit": "in budget",
+   "score": 3.6,
+   "wanted": false,
+   "category": "planter"
+  },
+  {
+   "rank": 4,
+   "id": "foam-roller",
+   "name": "Foam roller",
+   "price": [
+    15,
+    35
+   ],
+   "price_band": "$15-35",
+   "kind": "thing",
+   "effort": "low",
+   "personal": 1,
+   "sized": false,
+   "clues": [
+    "yoga"
+   ],
+   "fit": "in budget",
+   "score": 3.0,
+   "wanted": false,
+   "category": "foam-roller"
+  },
+  {
+   "rank": 5,
+   "id": "plant-care-kit-mister-snips-plant-food",
+   "name": "Plant care kit (mister, snips, plant food)",
+   "price": [
+    12,
+    25
+   ],
+   "price_band": "$12-25",
+   "kind": "thing",
+   "effort": "low",
+   "personal": 1,
+   "sized": false,
+   "clues": [
+    "houseplants"
+   ],
+   "fit": "in budget",
+   "score": 3.6,
+   "wanted": false,
+   "category": "plant-care"
+  }
+ ],
+ "wildcard": {
+  "rank": null,
+  "id": "drop-in-class-pack-yoga-spin-or-dance",
+  "name": "Drop-in class pack (yoga, spin or dance)",
+  "price": [
+   40,
+   120
+  ],
+  "price_band": "$40-120",
+  "kind": "experience",
+  "effort": "low",
+  "personal": 1,
+  "sized": false,
+  "clues": [
+   "yoga"
+  ],
+  "fit": "low end fits",
+  "score": 2.0,
+  "wanted": false,
+  "category": "class-pack"
+ },
+ "diy": {
+  "rank": null,
+  "id": "a-cutting-from-your-own-plant-rooted-in-a-jar",
+  "name": "A cutting from your own plant, rooted in a jar",
+  "price": [
+   0,
+   5
+  ],
+  "price_band": "$0-5",
+  "kind": "diy",
+  "effort": "low",
+  "personal": 1,
+  "sized": false,
+  "clues": [
+   "houseplants"
+  ],
+  "fit": "in budget",
+  "score": 3.2,
+  "wanted": false,
+  "category": "diy-cutting"
+ },
+ "excluded": [],
+ "card": {
+  "tone": "Warm and personal. A shared memory or a nickname is welcome.",
+  "versions": [
+   "sweet",
+   "funny"
+  ],
+  "hooks": [
+   "houseplants",
+   "yoga"
+  ],
+  "max_words": 60,
+  "banned": [
+   "another trip around the sun",
+   "hope your day is as special as you are",
+   "as special as you are",
+   "here's to many more",
+   "age is just a number",
+   "not getting older",
+   "getting better with age",
+   "over the hill",
+   "words can't express",
+   "words cannot express",
+   "from the bottom of my heart",
+   "live laugh love",
+   "all your wishes come true",
+   "special day for a special person",
+   "you deserve the world",
+   "you deserve it all",
+   "the best is yet to come",
+   "enjoy your special day",
+   "have a blessed day",
+   "hbd",
+   "wishing you all the best",
+   "thinking of you at this time",
+   "it's the thought that counts",
+   "treat yourself",
+   "you're one in a million"
+  ],
+  "name": null,
+  "pronoun": "she"
+ },
+ "before_you_buy": [
+  "Check current prices before you buy: these are rough bands, not live prices.",
+  "You have 14 days: order within about 7 days to leave room for shipping.",
+  "Some bands run past the budget: aim for the low end."
+ ],
+ "questions": [],
+ "allowed_prices": [
+  0,
+  5,
+  12,
+  15,
+  20,
+  25,
+  35,
+  40,
+  45,
+  60,
+  120
+ ]
+}
