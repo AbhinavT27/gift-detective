@@ -23,9 +23,9 @@ All paths are relative to this skill's folder. If you run from somewhere else, u
 python3 scripts/gift.py .gift/case.txt
 ```
 
-Optional flags if they told you separately: `--budget '$20-40'`, `--occasion birthday`, `--date 'Dec 30'`, `--age 8`.
+Optional flags if they told you separately: `--budget '$20-40'`, `--occasion birthday`, `--date 'Dec 30'`, `--age 8`. Pass `--today YYYY-MM-DD` with today's date so "Saturday" and "in 2 weeks" count from the right day.
 
-The script pulls every clue with **the exact phrase it came from**, works out the relationship (closeness 1-4: a coworker or secret santa gets safe gifts, a partner gets personal ones), the occasion, the budget (`$30`, `under 50`, `$20-40`, `around $100`, `no money`) and the days left. It removes anything matching a dislike or something they already have, scores nearly 200 generic gift ideas in `references/gift-catalog.json` (rough price bands, no brands), puts **anything they mentioned wanting at #1**, and spreads the lineup across different clues. It writes `.gift/case.json` and prints a digest.
+The script pulls every clue with **the exact phrase it came from**, works out the relationship (closeness 1-4: a coworker or secret santa gets safe gifts, a partner gets personal ones), the occasion, the budget (`$30`, `under 50`, `$20-40`, `around $100`, `no money`) and the days left. It removes anything matching a dislike or something they already have, scores about 200 generic gift ideas in `references/gift-catalog.json` (rough price bands, no brands), puts **anything they mentioned wanting at #1**, and spreads the lineup across different clues. It writes `.gift/case.json` and prints a digest.
 
 **Use its picks, its price bands and its clue phrases. Don't add gifts, prices or clues in your head.** If it says the wanted item has no price band, say "check the price". If it lists `questions`, ask them after the reply.
 
@@ -60,6 +60,8 @@ python3 scripts/check_gift.py reply.md --case .gift/case.json
 ```
 
 Fix every failure, then show the reply.
+
+The script also saved `.gift/reminders.ics`: a buy-by reminder (7 days before for shipping, or today if it's closer) and the gift day, named by occasion only. If the case has a date, end the reply with one line: `📎 Saved: .gift/reminders.ics (buy-by reminder and gift day for your calendar).`
 
 ## 4. Follow-ups
 

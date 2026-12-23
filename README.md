@@ -59,6 +59,7 @@ secret santa at work, $20, I barely know him: he has a dog and drinks cold brew
 - **✂️ No-budget option:** something you make or do, for next to nothing.
 - **💌 Card message:** a sweet version and a funny one (a simple one for sad occasions), under 60 words, specific to a clue, in the right tone for how close you are.
 - **🔎 Before you buy:** check current prices, sizes, and whether shipping makes the date (it counts the days).
+- **📎 Reminders you keep:** `.gift/reminders.ics`, a calendar file with a buy-by reminder (a week before, for shipping) and the gift day. It names the occasion only, no names or gift ideas.
 
 ## Examples
 
@@ -85,7 +86,8 @@ python3 scripts/check_gift.py reply.md --case .gift/case.json
 ```
 SKILL.md                        the skill (instructions Claude follows)
 scripts/gift.py                 reads clues (free text or a short form), budget, occasion, relationship, age and date;
-                                rules out dislikes and already-owned items; scores and ranks gift ideas
+                                rules out dislikes and already-owned items; scores and ranks gift ideas;
+                                writes .gift/reminders.ics (buy-by + gift-day reminders)
 scripts/check_gift.py           checks a reply against the case file
 references/gift-catalog.json    ~200 generic gift ideas: tags, rough price band, effort, experience vs thing, how personal,
                                 age range. No brands, no links

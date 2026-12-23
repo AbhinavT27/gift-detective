@@ -288,6 +288,14 @@
    ]
   },
   {
+   "label": "fantasy",
+   "pattern": "\\b(?:(?:reads?|reading)\\s+)?(?:(?:high|epic|cozy|urban)\\s+)?fantasy(?!\\s+(?:football|league|sports|baseball|basketball|hockey|draft|team))(?:\\s+(?:novels?|books?|series|stuff))?|\\bdragons?\\b|\\belves\\b|tolkien|lord of the rings|\\blotr\\b|dungeons (?:and|&) dragons|\\bd&d\\b|\\bdnd\\b|harry potter|game of thrones|the witcher|\\bfae\\b|romantasy",
+   "tags": [
+    "fantasy",
+    "reading"
+   ]
+  },
+  {
    "label": "reads",
    "pattern": "\\b(?:\\bread(?:s|ing|er)\\b|books?\\b|novels?|bookworm|book club|fantasy series|loves to read)",
    "tags": [

@@ -4523,6 +4523,283 @@
     "climbing session"
    ],
    "occasions": []
+  },
+  {
+   "id": "illustrated-edition-of-a-fantasy-favorite",
+   "name": "Illustrated or special edition of a fantasy favorite",
+   "price": [
+    30,
+    70
+   ],
+   "kind": "thing",
+   "personal": 2,
+   "ages": "all",
+   "category": "special-edition",
+   "tags": [
+    "fantasy",
+    "reading",
+    "sentimental"
+   ],
+   "effort": "low",
+   "keys": [
+    "illustrated edition",
+    "special edition",
+    "collector's edition"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "print-of-a-fantasy-world-map",
+   "name": "Print of the map from a fantasy world they love",
+   "price": [
+    15,
+    40
+   ],
+   "kind": "thing",
+   "personal": 2,
+   "ages": "all",
+   "category": "fantasy-map",
+   "tags": [
+    "fantasy",
+    "reading",
+    "decor",
+    "art"
+   ],
+   "effort": "low",
+   "keys": [
+    "fantasy map",
+    "world map print"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "next-book-in-their-fantasy-series",
+   "name": "Next book in the fantasy series they're reading",
+   "price": [
+    15,
+    30
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "all",
+   "category": "series-book",
+   "tags": [
+    "fantasy",
+    "reading"
+   ],
+   "effort": "low",
+   "keys": [
+    "next in the series",
+    "fantasy book"
+   ],
+   "occasions": [],
+   "safe": true
+  },
+  {
+   "id": "dragon-or-castle-bookends",
+   "name": "Dragon or castle bookends",
+   "price": [
+    25,
+    50
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "all",
+   "category": "bookends",
+   "tags": [
+    "fantasy",
+    "reading",
+    "decor"
+   ],
+   "effort": "low",
+   "keys": [
+    "bookends"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "polyhedral-dice-set-in-a-wooden-box",
+   "name": "Polyhedral dice set in a wooden box",
+   "price": [
+    15,
+    35
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "teen+",
+   "category": "dice",
+   "tags": [
+    "fantasy",
+    "board-games",
+    "gaming"
+   ],
+   "effort": "low",
+   "keys": [
+    "dice set",
+    "dice"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "fantasy-book-box-one-month",
+   "name": "Fantasy book box (one month: a new release plus small bookish extras)",
+   "price": [
+    35,
+    60
+   ],
+   "kind": "thing",
+   "personal": 2,
+   "ages": "teen+",
+   "category": "book-box",
+   "tags": [
+    "fantasy",
+    "reading"
+   ],
+   "effort": "low",
+   "keys": [
+    "book box"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "padded-book-sleeve",
+   "name": "Padded fabric book sleeve for carrying a book in a bag",
+   "price": [
+    12,
+    25
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "all",
+   "category": "book-sleeve",
+   "tags": [
+    "reading",
+    "fantasy",
+    "commute",
+    "student"
+   ],
+   "effort": "low",
+   "keys": [
+    "book sleeve"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "book-annotation-kit",
+   "name": "Book annotation kit (page tabs, soft highlighters, sticky notes)",
+   "price": [
+    10,
+    20
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "all",
+   "category": "annotation",
+   "tags": [
+    "reading",
+    "fantasy",
+    "student",
+    "learning"
+   ],
+   "effort": "low",
+   "keys": [
+    "annotation kit",
+    "book tabs"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "set-of-fantasy-enamel-pins",
+   "name": "Set of bookish or fantasy enamel pins",
+   "price": [
+    10,
+    20
+   ],
+   "kind": "thing",
+   "personal": 1,
+   "ages": "all",
+   "category": "pins",
+   "tags": [
+    "fantasy",
+    "reading",
+    "fashion"
+   ],
+   "effort": "low",
+   "keys": [
+    "enamel pin",
+    "pins"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "ticket-to-a-renaissance-faire-or-fantasy-con",
+   "name": "Ticket to a local Renaissance faire or fantasy convention",
+   "price": [
+    20,
+    60
+   ],
+   "kind": "experience",
+   "personal": 2,
+   "ages": "all",
+   "category": "faire",
+   "tags": [
+    "fantasy",
+    "history",
+    "travel"
+   ],
+   "effort": "low",
+   "keys": [
+    "renaissance faire",
+    "convention ticket"
+   ],
+   "occasions": [],
+   "wildcard": true
+  },
+  {
+   "id": "book-inspired-loose-leaf-tea-sampler",
+   "name": "Book-inspired loose-leaf tea sampler",
+   "price": [
+    15,
+    30
+   ],
+   "kind": "consumable",
+   "personal": 1,
+   "ages": "all",
+   "category": "book-tea",
+   "tags": [
+    "reading",
+    "fantasy",
+    "tea",
+    "cozy"
+   ],
+   "effort": "low",
+   "keys": [
+    "tea sampler"
+   ],
+   "occasions": []
+  },
+  {
+   "id": "handwritten-fantasy-reading-map-diy",
+   "name": "A hand-drawn map of their favorite fantasy world, or of your friendship drawn like one",
+   "price": [
+    0,
+    10
+   ],
+   "kind": "diy",
+   "personal": 3,
+   "ages": "all",
+   "category": "diy-map",
+   "tags": [
+    "fantasy",
+    "reading",
+    "sentimental",
+    "art"
+   ],
+   "effort": "medium",
+   "keys": [
+    "hand-drawn map"
+   ],
+   "occasions": []
   }
  ]
 }

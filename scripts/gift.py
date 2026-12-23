@@ -17,6 +17,8 @@ rough price bands, no brands) by how many clues they answer, budget fit, how clo
 occasion. Dislikes and "already has" items are removed before scoring. Prices are rough bands, never live prices.
 """
 import argparse
+import datetime as _dt
+import hashlib
 import json
 import re
 import sys
@@ -25,6 +27,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 REF = ROOT / "references"
+DEMO_TODAY = "2026-12-23"  # --demo always runs on this date (a Wednesday: Maya's Saturday birthday is 3 days out)
+SHIP_BUFFER_DAYS = 7  # the "leave room for shipping" days used in Before you buy
 
 STOP = set("""a an the and or of to in on for with by is are be as at that this it its from into each every all any some not no
 she he they her him his them their hers theirs i me my we our you your really very so just also too lot lots likes like loves love
@@ -98,7 +102,7 @@ CLOSENESS_TONE = {
 }
 
 
-INTENSE = r"super into|obsessed|nonstop|non-stop|really into|lives for|loves|is all about|every (?:day|morning|night|weekend)|\d+ times a week|all the time|constantly|huge \w+ fan|big \w+ fan"
+INTENSE = r"keeps saying|wants to get (?:back )?into|super into|obsessed|nonstop|non-stop|really into|lives for|loves|is all about|every (?:day|morning|night|weekend)|\d+ times a week|all the time|constantly|huge \w+ fan|big \w+ fan"
 CUSTOM = re.compile(r"custom|personali[sz]ed|engraved|printed with|made from their own|printed photo book|loaded with|star map", re.I)
 
 
@@ -317,8 +321,45 @@ def clauses(text):
     return [p.strip(" ,-") for p in parts if p and p.strip(" ,-")]
 
 
+PET_TAGS = {"pets", "dog", "cat"}
+NOT_PET_NAMES = {"she", "he", "they", "and", "but", "is", "who", "i", "the", "her", "his", "their", "also", "plus", "which", "so",
+                 "because", "for", "since", "who's", "that"}
+GENRES = (r"(?:fantasy|sci-?fi|science fiction|romance|mystery|mysteries|thrillers?|horror|manga|comics|graphic novels|poetry|"
+          r"history|biograph(?:y|ies)|ya|classics|memoirs?)")
+HOBBY_LEAD = re.compile(
+    r"(?:(?:she|he|they)\s+(?:keeps saying|said|mentioned|has been saying|told me|keeps talking about)\s+(?:(?:she|he|they)\s+)?)?"
+    r"(?:wants?|wanted|would love|has been wanting|been wanting|always wanted|has always wanted|has been meaning|been meaning)\s+to\s+"
+    r"(?:get (?:back )?into|take up|learn(?: how to)?|try|start|get better at|pick up|get back to)\s+(?:[a-z'-]+\s+)?$")
+MODIFIER_WORDS = {"film", "analog", "street", "wildlife", "landscape", "portrait", "food", "specialty", "craft", "indoor",
+                  "outdoor", "trail", "road"}
+
+
+def widen(cl, low, s, e, tags):
+    """Grow a clue to the words that make it specific: 'her dog Biscuit', 'reads fantasy novels',
+    'she keeps saying she wants to get back into film photography'. -> (s, e, pet name or None)."""
+    pet = None
+    if set(tags) & PET_TAGS:
+        m = re.match(r"(?:\s+(?:named|called))?,?\s+([A-Z][a-z]{1,15})\b(?!')", cl[e:])
+        if m and m.group(1).lower() not in STOP | NOT_PET_NAMES and not re.match(r"\s*:", cl[e + m.end():]):
+            pet, e = m.group(1), e + m.end()
+        m = re.search(r"\b(?:her|his|their|my|our)\s+(?:(?:little|old|new|senior|rescue|sweet|beloved|two|three)\s+)?$", low[:s])
+        if m:
+            s = m.start()
+    if "reading" in tags:
+        m = re.match(rf"\s+{GENRES}(?:\s+(?:novels?|books?|series))?\b", low[e:])
+        if m:
+            e += m.end()
+        m = re.search(rf"\b{GENRES}\s+$", low[:s])
+        if m:
+            s = m.start()
+    m = HOBBY_LEAD.search(low[:s])
+    if m:
+        s = m.start()
+    return s, e, pet
+
+
 def extract_clues(text, field="auto"):
-    """-> list of {phrase, field, tags, label, clause}. field: like / dislike / has / event / auto."""
+    """-> list of {phrase, field, tags, label, clause, pet?}. field: like / dislike / has / event / auto."""
     out = []
     for cl in clauses(text):
         taken = []
@@ -326,9 +367,21 @@ def extract_clues(text, field="auto"):
         for c in CLUES["clues"]:
             for m in re.finditer(c["pattern"], low):
                 s, e = m.span()
-                if any(s < te and e > ts for ts, te in taken):
+                if any(s < te and e > ts for ts, te, _ in taken):
                     continue
-                taken.append((s, e))
+                # a modifier right before another clue belongs to it: "film photography" is photography, not movies
+                nxt = next((k for k, (ts, te, _) in enumerate(taken) if ts == e + 1 and low[e] == " "), None)
+                if nxt is not None and low[s:e] in MODIFIER_WORDS:
+                    ts, te, idx = taken[nxt]
+                    taken[nxt] = (s, te, idx)
+                    out[idx]["phrase"] = cl[s:te]
+                    continue
+                ws, we, pet = widen(cl, low, s, e, c["tags"])
+                if not any(ws < te and we > ts for ts, te, _ in taken):
+                    s, e = ws, we
+                else:
+                    pet = None
+                taken.append((s, e, len(out)))
                 f = field
                 before = low[max(0, s - 32):s]
                 if f == "auto":
@@ -339,6 +392,8 @@ def extract_clues(text, field="auto"):
                     else:
                         f = "like"
                 out.append({"phrase": cl[s:e], "field": f, "tags": c["tags"], "label": c["label"], "clause": cl})
+                if pet:
+                    out[-1]["pet"] = pet
     return out
 
 
@@ -382,6 +437,11 @@ def extract_wants(text):
         if cut:
             obj = obj[:cut.start()]
         obj = obj.strip(" '\"")
+        hobby = re.sub(r"^(?:back into|into|back to)\s+", "", obj, flags=re.I)
+        if hobby != obj:  # "wants to get back into film photography" is an interest (a clue), not a thing to buy
+            if extract_clues(hobby):
+                continue
+            obj = hobby
         if content_words(obj):
             end = m.start(1) + m.group(1).find(obj) + len(obj)
             res.append({"phrase": text[m.start():end].strip(), "object": obj, "words": content_words(obj)})
@@ -431,7 +491,8 @@ def investigate(text, budget=None, occasion=None, relationship=None, age=None, w
     raw = (text or "").strip()
     if not raw:
         raise GiftError("the case file is empty. Tell me who it's for, the occasion, a budget and a few things about them")
-    today = today or date.today()
+    if today is None:
+        raise GiftError("no date to work from: pass today (the CLI uses --today, a fixed date in --demo, or the computer's date)")
     form = split_form(raw)
     full = raw
     extra = " ".join(x for x in [budget and f"budget {budget}", occasion, relationship, age and f"age {age}", when] if x)
@@ -587,6 +648,10 @@ def investigate(text, budget=None, occasion=None, relationship=None, age=None, w
                         break
                 matched.append({"phrase": phrase, "label": lab, "w": w, "strong": prim})
                 score += w
+        for mb in matched:  # a specific clue (fantasy: fantasy+reading) already covers the broad one (reads): don't count reading twice
+            if any(ma is not mb and ma["strong"] and groups[mb["label"]]["tags"][0] in groups[ma["label"]]["tags"][1:] for ma in matched):
+                score -= mb["w"] * 0.7
+                mb["w"] *= 0.3
         want_hit = None
         if matched:
             primary = max(matched, key=lambda x: x["w"])["phrase"]
@@ -730,7 +795,7 @@ def investigate(text, budget=None, occasion=None, relationship=None, age=None, w
         elif days <= 7:
             bb.append(f"It's {days} days away: check the delivery date before you order, or pick it up locally.")
         elif days <= 30:
-            bb.append(f"You have {days} days: order within about {days - 7} days to leave room for shipping.")
+            bb.append(f"You have {days} days: order within about {days - SHIP_BUFFER_DAYS} days to leave room for shipping.")
         else:
             bb.append(f"It's {days} days away, so shipping isn't a worry yet.")
     elif not zero_budget:
@@ -769,6 +834,7 @@ def investigate(text, budget=None, occasion=None, relationship=None, age=None, w
         "date": {"phrase": date_phrase, "date": ev_date.isoformat() if ev_date else None, "days_until": days,
                  "rush": days is not None and days <= 2},
         "clues": [{k: c[k] for k in ("phrase", "field", "tags", "label")} for c in clues],
+        "pets": [{"kind": c["label"], "name": c["pet"], "phrase": c["phrase"]} for c in clues if c.get("pet")],
         "context": context, "dislikes": dislikes, "already_has": has, "wants": [{k: w[k] for k in ("phrase", "object")} for w in wants],
         "flags": flags, "kid_skipped": kid_skipped, "case_notes": notes,
         "lineup": lineup_picks, "wildcard": wildcard, "diy": diy_pick,
@@ -777,6 +843,72 @@ def investigate(text, budget=None, occasion=None, relationship=None, age=None, w
                  "name": who["name"], "pronoun": who["pronoun"]},
         "before_you_buy": bb, "questions": questions, "allowed_prices": allowed,
     }
+
+
+# ---------- calendar (.ics) export: RFC 5545, stdlib only ----------
+
+def _ics_esc(s):
+    return str(s).replace("\\", "\\\\").replace(";", "\\;").replace(",", "\\,").replace("\r\n", "\n").replace("\n", "\\n")
+
+
+def _ics_fold(line):
+    """Fold lines longer than 75 octets (continuation lines start with one space)."""
+    if len(line.encode("utf-8")) <= 75:
+        return line
+    out, cur, size = [], "", 0
+    for ch in line:
+        n = len(ch.encode("utf-8"))
+        if size + n > (75 if not out else 74):
+            out.append(cur)
+            cur, size = "", 0
+        cur += ch
+        size += n
+    out.append(cur)
+    return "\r\n ".join(out)
+
+
+def write_ics(path, events, skill, stamp):
+    """events: [{summary, start (date or datetime), end?, description?, rrule?}]. stamp: the run's date (DTSTAMP)."""
+    lines = ["BEGIN:VCALENDAR", "VERSION:2.0", f"PRODID:-//AbhinavT27//{skill}//EN", "CALSCALE:GREGORIAN", "METHOD:PUBLISH"]
+    for ev in events:
+        start = ev["start"]
+        key = f"{ev['summary']}|{start.isoformat()}|{ev.get('description', '')}"
+        lines += ["BEGIN:VEVENT", f"UID:{hashlib.sha1(key.encode('utf-8')).hexdigest()[:20]}@{skill}", f"DTSTAMP:{stamp:%Y%m%d}T000000Z"]
+        if isinstance(start, _dt.datetime):
+            end = ev.get("end") or start + timedelta(hours=1)
+            lines += [f"DTSTART:{start:%Y%m%dT%H%M%S}", f"DTEND:{end:%Y%m%dT%H%M%S}"]
+        else:
+            end = ev.get("end") or start + timedelta(days=1)
+            lines += [f"DTSTART;VALUE=DATE:{start:%Y%m%d}", f"DTEND;VALUE=DATE:{end:%Y%m%d}"]
+        lines.append("SUMMARY:" + _ics_esc(ev["summary"]))
+        if ev.get("description"):
+            lines.append("DESCRIPTION:" + _ics_esc(ev["description"]))
+        if ev.get("rrule"):
+            lines.append("RRULE:" + ev["rrule"])
+        lines.append("END:VEVENT")
+    lines.append("END:VCALENDAR")
+    Path(path).write_bytes(("\r\n".join(_ics_fold(l) for l in lines) + "\r\n").encode("utf-8"))
+    return Path(path)
+
+
+def write_reminders(d, folder):
+    """.gift/reminders.ics: one all-day event on the buy-by date (occasion minus the shipping buffer, never before today)
+    and one on the occasion. Summaries name the occasion only: no names, clues or gift ideas, in case the calendar is shared."""
+    folder = Path(folder)
+    folder.mkdir(parents=True, exist_ok=True)
+    today = date.fromisoformat(d["today"])
+    events = []
+    if d["date"]["date"]:
+        day = date.fromisoformat(d["date"]["date"])
+        occ = d["occasion"]["name"] or "gift day"
+        buy_by = max(today, day - timedelta(days=SHIP_BUFFER_DAYS))
+        if buy_by < day:
+            events.append({"summary": f"Buy the {occ} gift (buy-by date)", "start": buy_by,
+                           "description": f"Order or pick up the gift today to have it by {day:%a %b} {day.day}. "
+                                          "Gift Detective prices are rough bands: check the current price before you buy."})
+        events.append({"summary": f"{occ[:1].upper() + occ[1:]}: gift day", "start": day,
+                       "description": "The gift and card from your Gift Detective case are due today."})
+    return write_ics(folder / "reminders.ics", events, "gift-detective", today)
 
 
 def digest(d):
@@ -813,6 +945,11 @@ def digest(d):
     return "\n".join(L)
 
 
+def system_today():
+    """The computer's date: only used when neither --today nor --demo gives one."""
+    return date.today()
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("case", nargs="?", help="a text file with the clues, or - for stdin")
@@ -835,7 +972,7 @@ def main(argv=None):
             text = sys.stdin.read()
         else:
             text = Path(a.case).read_text(encoding="utf-8")
-        today = date.fromisoformat(a.today) if a.today else None
+        today = date.fromisoformat(a.today) if a.today else (date.fromisoformat(DEMO_TODAY) if (a.demo or (not a.case and not a.text)) else system_today())
         d = investigate(text, a.budget, a.occasion, a.relationship, a.age, a.date, today)
     except FileNotFoundError as e:
         print(f"error: no file at {e.filename}", file=sys.stderr)
@@ -851,6 +988,9 @@ def main(argv=None):
     out.write_text(json.dumps(d, indent=1, ensure_ascii=False), encoding="utf-8")
     print(digest(d))
     print(f"Saved {out}")
+    ics = write_reminders(d, out.parent)
+    n = ics.read_bytes().count(b"BEGIN:VEVENT")
+    print(f"Export: {ics} ({'buy-by and gift-day reminders' if n == 2 else 'gift-day reminder' if n == 1 else 'no date found, so no reminders yet'})")
     return 0
 
 

@@ -286,5 +286,138 @@ class TestRecordedRuns(unittest.TestCase):
             self.assertEqual(probs, [], f"{r.name}: {probs}")
 
 
+class TestDeterministicDates(unittest.TestCase):
+    """Recorded-run bug: one path read the computer's clock instead of --today. Nothing may call date.today() now."""
+
+    def setUp(self):
+        class NoClock(date):
+            @classmethod
+            def today(cls):
+                raise AssertionError("read the system clock")
+        self.real = gift.date
+        gift.date = NoClock
+
+    def tearDown(self):
+        gift.date = self.real
+
+    def test_investigate_never_reads_the_clock(self):
+        d = run("my roommate's birthday is in 3 days, $30, she loves bouldering")
+        self.assertEqual((d["today"], d["date"]["date"], d["date"]["days_until"]), ("2026-12-23", "2026-12-26", 3))
+        with self.assertRaises(gift.GiftError):
+            gift.investigate("my roommate, $30, bouldering")  # no today passed: refuse, don't guess
+
+    def test_demo_and_today_flag_use_fixed_dates(self):
+        import tempfile
+        with tempfile.TemporaryDirectory() as td:
+            for argv, want in ((["--demo"], gift.DEMO_TODAY), (["--text", "dad, $50, likes jazz, birthday on Friday", "--today", "2027-03-01"], "2027-03-01")):
+                out = Path(td) / "case.json"
+                self.assertEqual(gift.main(argv + ["--out", str(out)]), 0)
+                self.assertEqual(json.loads(out.read_text())["today"], want)
+
+    def test_demo_is_byte_for_byte_repeatable(self):
+        import tempfile
+        with tempfile.TemporaryDirectory() as td:
+            outs = []
+            for i in range(2):
+                out = Path(td) / f"r{i}" / "case.json"
+                r = subprocess.run([sys.executable, "-I", str(ROOT / "scripts" / "gift.py"), "--demo", "--out", str(out)], capture_output=True, text=True)
+                self.assertEqual(r.returncode, 0, r.stderr)
+                outs.append((out.read_bytes(), (out.parent / "reminders.ics").read_bytes()))
+            self.assertEqual(outs[0], outs[1])
+
+
+class TestClues(unittest.TestCase):
+    def test_pet_name_is_kept(self):
+        d = run("my sister's birthday is on Saturday, $40. She loves her dog Biscuit and goes running")
+        self.assertEqual(d["pets"], [{"kind": "dog", "name": "Biscuit", "phrase": "her dog Biscuit"}])
+        self.assertIn("her dog Biscuit", [c["phrase"] for c in d["clues"]])
+        self.assertIn("her dog Biscuit", d["card"]["hooks"])
+        d2 = run("secret santa at work, $20, I barely know the guy. he has a dog named Biscuit and always has a cold brew")
+        self.assertEqual(d2["pets"][0]["name"], "Biscuit")
+        d3 = run("my roommate, $30, she has a cat. She is always cold")
+        self.assertEqual(d3["pets"], [])  # "She" is not the cat's name
+
+    def test_long_clue_phrase_and_hobby_want(self):
+        text = "best friend's birthday, $40. she keeps saying she wants to get back into film photography"
+        d = run(text)
+        phrases = [c["phrase"] for c in d["clues"]]
+        self.assertIn("she keeps saying she wants to get back into film photography", phrases)
+        self.assertNotIn("movies", {c["label"] for c in d["clues"]})  # "film" here is photography, not movies
+        self.assertEqual(d["wants"], [])  # an interest to feed, not a product called "Back into film photography"
+        self.assertFalse(any(p["name"].lower().startswith("back into") for p in d["lineup"]))
+        self.assertTrue(all(p.lower() in text.lower() for p in phrases))
+        self.assertEqual(d["lineup"][0]["category"] in {"phone-lens", "instant-camera", "photo-book"}, True)
+
+    def test_reads_fantasy_phrase(self):
+        d = run("gf bday next fri, budget 50-75 bucks. she's obsessed w/ her cat, reads fantasy nonstop")
+        phrases = {c["phrase"]: c["label"] for c in d["clues"]}
+        self.assertEqual(phrases.get("reads fantasy"), "fantasy")
+        self.assertEqual(phrases.get("her cat"), "cat")
+        self.assertNotIn("fantasy", {c["label"] for c in run("brother, $40, he plays fantasy football and loves grilling")["clues"]})
+
+
+class TestFantasyCatalog(unittest.TestCase):
+    def test_new_items_well_formed(self):
+        fant = [i for i in gift.CATALOG if "fantasy" in i["tags"]]
+        self.assertGreaterEqual(len(fant), 8)
+        keys = set(gift.CATALOG[0].keys()) - {"safe", "wildcard", "sized"}
+        for i in fant:
+            self.assertTrue(keys <= set(i), i["id"])
+            lo, hi = i["price"]
+            self.assertTrue(0 <= lo <= hi <= 100, i["id"])
+            self.assertIn(i["kind"], {"thing", "experience", "consumable", "diy"})
+        self.assertEqual(len({i["id"] for i in gift.CATALOG}), len(gift.CATALOG))
+        tags = {t for i in gift.CATALOG for t in i["tags"]}
+        for c in gift.CLUES["clues"]:
+            for t in c["tags"]:
+                if t not in ("has-everything", "minimalist", "no-alcohol", "vegan"):
+                    self.assertIn(t, tags, c["label"])
+
+    def test_fantasy_reader_gets_fantasy_ideas(self):
+        d = run("coworker leaving, $25, she's always reading epic fantasy and plays d&d on weekends")
+        fant = [p for p in d["lineup"] if "fantasy" in {t for i in gift.CATALOG if i["id"] == p["id"] for t in i["tags"]}]
+        self.assertGreaterEqual(len(fant), 3)
+        for p in d["lineup"]:
+            self.assertLessEqual(p["price"][0], 25)
+
+
+class TestReminders(unittest.TestCase):
+    def ics(self, d):
+        import tempfile
+        with tempfile.TemporaryDirectory() as td:
+            raw = gift.write_reminders(d, td).read_bytes()
+        self.assertTrue(raw.startswith(b"BEGIN:VCALENDAR\r\n") and raw.endswith(b"END:VCALENDAR\r\n"))
+        self.assertNotIn(b"\n", raw.replace(b"\r\n", b""))
+        self.assertTrue(all(len(l) <= 75 for l in raw.split(b"\r\n")))
+        return raw.decode().replace("\r\n ", "")
+
+    def test_demo_writes_buy_by_and_gift_day(self):
+        import tempfile
+        with tempfile.TemporaryDirectory() as td:
+            out = Path(td) / "case.json"
+            r = subprocess.run([sys.executable, "-I", str(ROOT / "scripts" / "gift.py"), "--demo", "--out", str(out)], capture_output=True, text=True)
+            self.assertEqual(r.returncode, 0, r.stderr)
+            self.assertTrue(r.stdout.strip().splitlines()[-1].startswith("Export: "))
+            text = (Path(td) / "reminders.ics").read_bytes().decode().replace("\r\n ", "")
+        self.assertIn("PRODID:-//AbhinavT27//gift-detective//EN", text)
+        self.assertEqual(text.count("BEGIN:VEVENT"), 2)
+        self.assertIn("DTSTART;VALUE=DATE:20261223", text)  # 3 days out: buy today
+        self.assertIn("DTSTART;VALUE=DATE:20261226", text)  # Saturday
+        self.assertNotIn("Maya", text)  # no names or clues in a calendar that might be shared
+        self.assertNotIn("bouldering", text)
+
+    def test_buy_by_is_seven_days_before(self):
+        d = run("dad's 60th birthday on Jan 20, $100, likes jazz")
+        text = self.ics(d)
+        self.assertIn("DTSTART;VALUE=DATE:20270113", text)
+        self.assertIn("DTSTART;VALUE=DATE:20270120", text)
+        self.assertIn("SUMMARY:Buy the birthday gift (buy-by date)", text)
+
+    def test_no_date_means_no_events(self):
+        text = self.ics(run("my coworker, $20, loves tea"))
+        self.assertEqual(text.count("BEGIN:VEVENT"), 0)
+        self.assertIn("END:VCALENDAR", text)
+
+
 if __name__ == "__main__":
     unittest.main()
